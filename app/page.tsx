@@ -15,6 +15,8 @@ import {
 } from "./types";
 import { STUDY_CONFIG } from "./study-config";
 import cisDfQuestionsData from "./data/examtopics-cis-df.json";
+import cisItsmQuestionsData from "./data/examtopics-cis-itsm.json";
+import cisHrQuestionsData from "./data/examtopics-cis-hr.json";
 import examtopicsCadQuestionsData from "./data/examtopics-cad.json";
 import localCadQuestionsData from "./data/local-cad.json";
 
@@ -115,6 +117,33 @@ export default function Home() {
       if (selectedSource === "examtopics") return examtopics;
       if (selectedSource === "local") return local;
       return [...examtopics, ...local];
+    }
+
+    if (selectedExam === "cis-df") {
+      const cisExamtopics = normalizeQuestions(
+        cisDfQuestionsData as Question[],
+        "cis-df",
+        "examtopics"
+      );
+      return cisExamtopics;
+    }
+
+    if (selectedExam === "cis-itsm") {
+      const cisItsmExamtopics = normalizeQuestions(
+        cisItsmQuestionsData as Question[],
+        "cis-itsm",
+        "examtopics"
+      );
+      return cisItsmExamtopics;
+    }
+
+    if (selectedExam === "cis-hr") {
+      const cisHrExamtopics = normalizeQuestions(
+        cisHrQuestionsData as Question[],
+        "cis-hr",
+        "examtopics"
+      );
+      return cisHrExamtopics;
     }
 
     const cisExamtopics = normalizeQuestions(

@@ -1,0 +1,6613 @@
+[
+  {
+    "id": 600001,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 1,
+    "topic": 1,
+    "question": "When creating a catalog, which field specifies who is able to create, modify, and publish items in the catalog?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Editors"
+      },
+      {
+        "letter": "B",
+        "text": "Item Admins"
+      },
+      {
+        "letter": "C",
+        "text": "Item Owners"
+      },
+      {
+        "letter": "D",
+        "text": "Authors"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600002,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 2,
+    "topic": 1,
+    "question": "When defining catalog categories and subcategories, what are some good practices to follow? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Align categories with CMDB classes where possible"
+      },
+      {
+        "letter": "B",
+        "text": "Keep the number of top-level categories to 8-10"
+      },
+      {
+        "letter": "C",
+        "text": "Remember that items can only be assigned to one category"
+      },
+      {
+        "letter": "D",
+        "text": "Do not go to deep with subcategories: go only 1-2 levels deep"
+      }
+    ],
+    "correctAnswer": "BD",
+    "suggestedAnswer": "BD",
+    "explanation": ""
+  },
+  {
+    "id": 600003,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 5,
+    "topic": 1,
+    "question": "In request fulfillment, approvals can be required before a request can be fulfilled. Your customer is worried about requests getting stuck in the process flow, if the approver is on extended absence from the office.\nWhat can you suggest to alleviate this concern? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The approver can use the Delegate module to assign a person to approve on their behalf, while they are away from the office"
+      },
+      {
+        "letter": "B",
+        "text": "The approver can set their approval notifications to forward to their personal email address"
+      },
+      {
+        "letter": "C",
+        "text": "The approval can be defined as a group approval, where any member of the group can approve"
+      },
+      {
+        "letter": "D",
+        "text": "The approver can set their approval notifications to auto-reply with “approved” in the subject line"
+      }
+    ],
+    "correctAnswer": "AC",
+    "suggestedAnswer": "AC",
+    "explanation": ""
+  },
+  {
+    "id": 600004,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 7,
+    "topic": 1,
+    "question": "Released in Quebec, what tool enables you to delegate the creation and maintenance of common and simple use case Catalog Items to business users?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Catalog Wizard"
+      },
+      {
+        "letter": "B",
+        "text": "Catalog Designer"
+      },
+      {
+        "letter": "C",
+        "text": "Catalog Item Builder"
+      },
+      {
+        "letter": "D",
+        "text": "Catalog Builder"
+      }
+    ],
+    "correctAnswer": "D",
+    "suggestedAnswer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 600005,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 9,
+    "topic": 1,
+    "question": "Request fulfillment relies on three record types, Requests, Requested Items, and Catalog Tasks. The lifecycle status of these records is reflected in a combination of state and stage fields. Which status field is set by the flow?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Stage on Requested item"
+      },
+      {
+        "letter": "B",
+        "text": "Status on Request"
+      },
+      {
+        "letter": "C",
+        "text": "State on Catalog Task"
+      },
+      {
+        "letter": "D",
+        "text": "State on Requested Item"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600006,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 4,
+    "topic": 1,
+    "question": "What would you use to create Incident records, based on email sent by users or systems?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Record Producer"
+      },
+      {
+        "letter": "B",
+        "text": "Inbound Flow Action"
+      },
+      {
+        "letter": "C",
+        "text": "Data Collection Job"
+      },
+      {
+        "letter": "D",
+        "text": "Transform Map"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600007,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 6,
+    "topic": 1,
+    "question": "What tools are available to the assignee to help resolve an incident? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Knowledge Articles"
+      },
+      {
+        "letter": "B",
+        "text": "Known Errors"
+      },
+      {
+        "letter": "C",
+        "text": "CI Class Manager"
+      },
+      {
+        "letter": "D",
+        "text": "Enterprise CMDB Dashboard"
+      },
+      {
+        "letter": "E",
+        "text": "Incident Overview Dashboard"
+      }
+    ],
+    "correctAnswer": "AB",
+    "suggestedAnswer": "AB",
+    "explanation": ""
+  },
+  {
+    "id": 600008,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 8,
+    "topic": 1,
+    "question": "When you activate the ITSM Roles plugin, what additional granular roles are created for the Incident application? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "sn_incident_update"
+      },
+      {
+        "letter": "B",
+        "text": "sn_incident_read"
+      },
+      {
+        "letter": "C",
+        "text": "sn_incident_write"
+      },
+      {
+        "letter": "D",
+        "text": "sn_incident_insert"
+      }
+    ],
+    "correctAnswer": "BC",
+    "suggestedAnswer": "BC",
+    "explanation": ""
+  },
+  {
+    "id": 600009,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 10,
+    "topic": 1,
+    "question": "Your customer is complaining that Service Desk users keep accidentally assigning Incidents to the Network CAB, instead of Network Support You have confirmed that:\nThe Network Support group record has the Group types: Incident and Change\nThe Network CAB group record has the Group type: Change\nWhat could you do on the incident form, for the Assignment Group field, to resolve this issue?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Add a UI action to hide the Network CAB group from the list"
+      },
+      {
+        "letter": "B",
+        "text": "Add a UI action to provide an error message if the Network CAB group is selected"
+      },
+      {
+        "letter": "C",
+        "text": "Add Dictionary Override to specify the Incident group Reference Qualifier"
+      },
+      {
+        "letter": "D",
+        "text": "Modify the choice list to include only the appropriate group types"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600010,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 11,
+    "topic": 1,
+    "question": "What are some good practices for guiding your customers' use of Notifications? (Choose three.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Make sure Notification requirements and test plans are in the project scope from the start"
+      },
+      {
+        "letter": "B",
+        "text": "Get input from Marketing department, regarding format of customer/caller facing notifications"
+      },
+      {
+        "letter": "C",
+        "text": "Use templates to ensure consistency and ease of configuration"
+      },
+      {
+        "letter": "D",
+        "text": "Use incident.itil.role template as the master template to build all other ITSM templates"
+      },
+      {
+        "letter": "E",
+        "text": "When possible, maximize the quantity of email updates to customers"
+      }
+    ],
+    "correctAnswer": "ABC",
+    "suggestedAnswer": "ABC",
+    "explanation": ""
+  },
+  {
+    "id": 600011,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 4,
+    "topic": 1,
+    "question": "What is normally done when a Root Cause and a Workaround are identified for a problem to document the quickest known resolution?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Publish Workaround"
+      },
+      {
+        "letter": "B",
+        "text": "Document a Known error"
+      },
+      {
+        "letter": "C",
+        "text": "Complete Investigation"
+      },
+      {
+        "letter": "D",
+        "text": "Complete RCA"
+      },
+      {
+        "letter": "E",
+        "text": "Document Five Whys"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600012,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 12,
+    "topic": 1,
+    "question": "Your customer wants Problem records to be assigned automatically to the Support group associated with the CI on the problem record.\nWhich business rule already satisfies this requirement?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Populate Assignment Group based on CI/SO"
+      },
+      {
+        "letter": "B",
+        "text": "Populate Assignment Group based on Cl Support Group"
+      },
+      {
+        "letter": "C",
+        "text": "Problem Assignment Group based on CI Support Group"
+      },
+      {
+        "letter": "D",
+        "text": "ITSM Best Practice Group Assignment"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600013,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 13,
+    "topic": 1,
+    "question": "Your customer wants to change the way Priority on Problem records is calculated based on Impact and Urgency.\nWhich module should you use to locate and update the Priority Problem Lookup record?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Priority Matrix"
+      },
+      {
+        "letter": "B",
+        "text": "Choice Lists"
+      },
+      {
+        "letter": "C",
+        "text": "Data Lookup Definitions"
+      },
+      {
+        "letter": "D",
+        "text": "Priority Rule Definitions"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600014,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 14,
+    "topic": 1,
+    "question": "The current status of a problem record is tracked in the State field. Each state has a label, value and constant. This example is for Fix in Progress state:\nLabel: Fix in Progress -\nValue: 104 -\nConstant Problem State STATES.FIX IN PROGRESS\nYour customer wants to add a prerequisite for moving out of the Fix in Progress state. When you update the script include which value is better to use in the script?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "104"
+      },
+      {
+        "letter": "B",
+        "text": "\"Fix in Progress\""
+      },
+      {
+        "letter": "C",
+        "text": "ProblemState.STATES.FIX_IN_PROGRESS"
+      },
+      {
+        "letter": "D",
+        "text": "104.ProblemState.STATES.FIX_IN_PROGRESS"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600015,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 15,
+    "topic": 1,
+    "question": "A problem investigation had been previously closed, because the risk was accepted, in favor of using the workaround, instead of applying the fix. After a couple of weeks, the issue starts to occur more frequently, so management wants to re-visit the root cause analysis.\nWhat would be the next step for this problem?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "If 7 days has passed, since the Problem was closed, it cannot be re-opened"
+      },
+      {
+        "letter": "B",
+        "text": "Problem Manager clicks Re-Analyze on the Problem record"
+      },
+      {
+        "letter": "C",
+        "text": "Problem Assignee clicks Re-Open on the Problem record"
+      },
+      {
+        "letter": "D",
+        "text": "Administrator clicks Re-Open on the Problem Record"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600016,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 16,
+    "topic": 1,
+    "question": "A customer requires incidents to automatically move to a Closed state from Resolved after 7 days. How is this configured? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Configure the incident lifecycle flow script action"
+      },
+      {
+        "letter": "B",
+        "text": "Configure the number of days Resolved incidents automatically close property"
+      },
+      {
+        "letter": "C",
+        "text": "Configure the incident lifecycle timeline property"
+      },
+      {
+        "letter": "D",
+        "text": "Enable the auto closure of Incidents based on Resolution date property"
+      }
+    ],
+    "correctAnswer": "BD",
+    "suggestedAnswer": "BD",
+    "explanation": ""
+  },
+  {
+    "id": 600017,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 17,
+    "topic": 1,
+    "question": "On the ‘Create New’ change landing page in Service Operations Workspace, what class label is displayed for the Emergency change model?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Unauthorized"
+      },
+      {
+        "letter": "B",
+        "text": "Default"
+      },
+      {
+        "letter": "C",
+        "text": "Break/fix"
+      },
+      {
+        "letter": "D",
+        "text": "Out-of-the-box"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600018,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 18,
+    "topic": 1,
+    "question": "Which of these can be defined using step based fulfillment in Catalog Builder? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Approvals"
+      },
+      {
+        "letter": "B",
+        "text": "Subflow triggers"
+      },
+      {
+        "letter": "C",
+        "text": "Notifications"
+      },
+      {
+        "letter": "D",
+        "text": "Tasks"
+      },
+      {
+        "letter": "E",
+        "text": "Payment processing"
+      }
+    ],
+    "correctAnswer": "AD",
+    "suggestedAnswer": "AD",
+    "explanation": ""
+  },
+  {
+    "id": 600019,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 19,
+    "topic": 1,
+    "question": "Which Service Portfolio Management phase does a service belong to when it is in operational state?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Active"
+      },
+      {
+        "letter": "B",
+        "text": "Retired"
+      },
+      {
+        "letter": "C",
+        "text": "Catalog"
+      },
+      {
+        "letter": "D",
+        "text": "Pipeline"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600020,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 20,
+    "topic": 1,
+    "question": "The Problem table is extended from what table?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Task"
+      },
+      {
+        "letter": "B",
+        "text": "Major Incident"
+      },
+      {
+        "letter": "C",
+        "text": "Outage"
+      },
+      {
+        "letter": "D",
+        "text": "Problem Task"
+      },
+      {
+        "letter": "E",
+        "text": "Incident"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600021,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 21,
+    "topic": 1,
+    "question": "Inside a change flow, you can automate a task with a sequence of related steps, like looking up a record, creating a record, or applying a policy. What is this component of the flow called?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Flow Actions"
+      },
+      {
+        "letter": "B",
+        "text": "Flow Activities"
+      },
+      {
+        "letter": "C",
+        "text": "Flow Steps"
+      },
+      {
+        "letter": "D",
+        "text": "Action Pills"
+      },
+      {
+        "letter": "E",
+        "text": "Flow Tasks"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600022,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 22,
+    "topic": 1,
+    "question": "On the Release record, what are the available options on the Release phase list?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Requirement Gathering, Design, Build, Roll-out, Unit Testing, User Acceptance, Pilot"
+      },
+      {
+        "letter": "B",
+        "text": "Scoping, Design, Develop, Deployment, Unit Testing, Integration, Pilot"
+      },
+      {
+        "letter": "C",
+        "text": "Analyze, Design, Development, Build, Roll-out, QA, User Acceptance"
+      },
+      {
+        "letter": "D",
+        "text": "Requirement Gathering, Design, Development, Build, Deployment, QA, User Acceptance"
+      }
+    ],
+    "correctAnswer": "D",
+    "suggestedAnswer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 600023,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 23,
+    "topic": 1,
+    "question": "You have created a new Change model and added a new Approval Policy for that model. But the newly defined approval is not triggering. What could cause this issue?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The business rule \"Apply approval policy\" on the change_request table has not been updated to include the new Approval Policy."
+      },
+      {
+        "letter": "B",
+        "text": "The \"Apply Change Approval Policy\" action in the flow created for the new change model does not reference the new Approval Policy."
+      },
+      {
+        "letter": "C",
+        "text": "The workflow that triggers the Approval Policy for the new model has not been created using the workflow editor."
+      },
+      {
+        "letter": "D",
+        "text": "The system property \"glide.ui.approval.policies\" has not been updated to include the new Approval Policy."
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600024,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 24,
+    "topic": 1,
+    "question": "In the Quebec release of Change management, what new architectural features were added?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Catalog builder and Change Designer"
+      },
+      {
+        "letter": "B",
+        "text": "Change Flows, Change Designer and Change Approval Matrix"
+      },
+      {
+        "letter": "C",
+        "text": "Change Models, Change Flows and State Transition Models"
+      },
+      {
+        "letter": "D",
+        "text": "Change PIR Assessments, Change Designer and Change Approval Policies"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600025,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 25,
+    "topic": 1,
+    "question": "A customer requests that when the Service Desk agent clicks on the information icon for the Caller's name, the quick view frame shows only the following fields:\nUser name -\nManager name -\nEmail Address -\nEmployee ID -\nHow would you modify the quick view frame?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Update the sys_popup view for the user table"
+      },
+      {
+        "letter": "B",
+        "text": "Update the sys_quick view for the caller table"
+      },
+      {
+        "letter": "C",
+        "text": "Update the sys_popup view for the caller table"
+      },
+      {
+        "letter": "D",
+        "text": "Update the sys_quick view for the user table"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600026,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 28,
+    "topic": 1,
+    "question": "What types of Conflicts are detected automatically on the Change request? (Choose three.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Conflict with Assignee Shift Schedule"
+      },
+      {
+        "letter": "B",
+        "text": "Conflict with Blackout Schedule"
+      },
+      {
+        "letter": "C",
+        "text": "Conflict with Company Holiday Schedule"
+      },
+      {
+        "letter": "D",
+        "text": "Another change for the same CI, at the same time"
+      },
+      {
+        "letter": "E",
+        "text": "Conflict with Maintenance Window"
+      }
+    ],
+    "correctAnswer": "BDE",
+    "suggestedAnswer": "BDE",
+    "explanation": ""
+  },
+  {
+    "id": 600027,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 30,
+    "topic": 1,
+    "question": "How are Releases related to Changes?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Releases are comprised of one or more Changes"
+      },
+      {
+        "letter": "B",
+        "text": "Changes are comprised of one or more Releases"
+      },
+      {
+        "letter": "C",
+        "text": "Releases are implemented prior to Changes"
+      },
+      {
+        "letter": "D",
+        "text": "Changes are implemented prior to Releases"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600028,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 31,
+    "topic": 1,
+    "question": "Which workflow is defined as: Requests approval from a manager of the knowledge base before moving the article to the retired state. The workflow is canceled and the article remains in the published state if any manager rejects the request.",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Knowledge – Article Retire"
+      },
+      {
+        "letter": "B",
+        "text": "Knowledge – Retire Authorize"
+      },
+      {
+        "letter": "C",
+        "text": "Knowledge – Approval Retire"
+      },
+      {
+        "letter": "D",
+        "text": "Knowledge – Retire-Approval Required"
+      },
+      {
+        "letter": "E",
+        "text": "Knowledge – Instant Retire"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600029,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 33,
+    "topic": 1,
+    "question": "What Knowledge base feature can you use to standardize the sections and fonts on a knowledge article?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Article designer"
+      },
+      {
+        "letter": "B",
+        "text": "Coaching loops"
+      },
+      {
+        "letter": "C",
+        "text": "Templates"
+      },
+      {
+        "letter": "D",
+        "text": "Article layout"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600030,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 35,
+    "topic": 1,
+    "question": "Which of the following roles has the ability to create and manage user criteria for service catalogs?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "catalog_admin"
+      },
+      {
+        "letter": "B",
+        "text": "itil_admin"
+      },
+      {
+        "letter": "C",
+        "text": "catalog_manager"
+      },
+      {
+        "letter": "D",
+        "text": "catalog_criteria_admin"
+      },
+      {
+        "letter": "E",
+        "text": "catalog_criteria_manager"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600031,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 34,
+    "topic": 1,
+    "question": "On a request form, the requester needs to indicate when they need to receive the item.\nWhat Variable type would you use for this information?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Date"
+      },
+      {
+        "letter": "B",
+        "text": "Due Date"
+      },
+      {
+        "letter": "C",
+        "text": "Date Picker"
+      },
+      {
+        "letter": "D",
+        "text": "Duration"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600032,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 36,
+    "topic": 1,
+    "question": "Which type of catalog item may be found in a Service Catalog?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Requested Items"
+      },
+      {
+        "letter": "B",
+        "text": "Content Items"
+      },
+      {
+        "letter": "C",
+        "text": "Categories"
+      },
+      {
+        "letter": "D",
+        "text": "Execution Plans"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600033,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 37,
+    "topic": 1,
+    "question": "When using Inbound Email Actions, what happens if an email is received which has no watermark or reference number?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "New incident created from the message"
+      },
+      {
+        "letter": "B",
+        "text": "New interaction is created from the message"
+      },
+      {
+        "letter": "C",
+        "text": "Email is rejected and auto-reply sent to sender"
+      },
+      {
+        "letter": "D",
+        "text": "New case is created from the message"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600034,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 39,
+    "topic": 1,
+    "question": "When a user submits a service request from a catalog, what actions are triggered, based on the flow definition? (Choose three.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tasks"
+      },
+      {
+        "letter": "B",
+        "text": "Access Controls"
+      },
+      {
+        "letter": "C",
+        "text": "Action Specs"
+      },
+      {
+        "letter": "D",
+        "text": "Notifications"
+      },
+      {
+        "letter": "E",
+        "text": "Approvals"
+      }
+    ],
+    "correctAnswer": "ADE",
+    "suggestedAnswer": "ADE",
+    "explanation": ""
+  },
+  {
+    "id": 600035,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 40,
+    "topic": 1,
+    "question": "When building out a service catalog, categorizing items helps users navigate and search in the catalog. Which roles would allow you to create and maintain categories? (Choose three.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "catalog_admin"
+      },
+      {
+        "letter": "B",
+        "text": "itil_admin"
+      },
+      {
+        "letter": "C",
+        "text": "catalog_manager"
+      },
+      {
+        "letter": "D",
+        "text": "catalog_editor"
+      },
+      {
+        "letter": "E",
+        "text": "catalog_builder_editor"
+      }
+    ],
+    "correctAnswer": "ACD",
+    "suggestedAnswer": "ACD",
+    "explanation": ""
+  },
+  {
+    "id": 600036,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 26,
+    "topic": 1,
+    "question": "The Problem Manager wants the Problem Coordinators to be able to Re-analyze a Completed Problem.\nWhich module could they use to make this change?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Problem > Administration » Problem Properties"
+      },
+      {
+        "letter": "B",
+        "text": "System UI > UI Action Groups"
+      },
+      {
+        "letter": "C",
+        "text": "State Management > State Models"
+      },
+      {
+        "letter": "D",
+        "text": "System UI > Form Actions"
+      },
+      {
+        "letter": "E",
+        "text": "System UI > UI Actions"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600037,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 27,
+    "topic": 1,
+    "question": "Your Problem Manager has a structured problem management process, which includes a final review of the solution implemented and of the data regarding incident reduction. When a problem is resolved, after implementing a fix, they want the Post Fix Review task to be automatically created and assigned to the Problem assignee.\nWhat feature would you use to meet this requirement?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "State Model"
+      },
+      {
+        "letter": "B",
+        "text": "Workflow Dashboard"
+      },
+      {
+        "letter": "C",
+        "text": "Action Modeler"
+      },
+      {
+        "letter": "D",
+        "text": "Task Creator"
+      },
+      {
+        "letter": "E",
+        "text": "Flow Designer"
+      }
+    ],
+    "correctAnswer": "E",
+    "suggestedAnswer": "E",
+    "explanation": ""
+  },
+  {
+    "id": 600038,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 29,
+    "topic": 1,
+    "question": "Your customer needs help defining Category values for the Problem records. What approach should you suggest? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Re-use existing categories from legacy systems"
+      },
+      {
+        "letter": "B",
+        "text": "Define categories based on the customer’s CMDB classes"
+      },
+      {
+        "letter": "C",
+        "text": "Re-use existing categories from incident management"
+      },
+      {
+        "letter": "D",
+        "text": "Define categories based on ITIL problem taxonomy"
+      }
+    ],
+    "correctAnswer": "BC",
+    "suggestedAnswer": "BC",
+    "explanation": ""
+  },
+  {
+    "id": 600039,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 32,
+    "topic": 1,
+    "question": "When a user clicks on the Communicate fix UI action on the Problem form, what happens?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Fix is written to the Comments field on any Incident associated with the problem, which is On Hold, Awaiting Problem"
+      },
+      {
+        "letter": "B",
+        "text": "Fix is written to the Work notes field on any Incident associated with the problem, which is Active"
+      },
+      {
+        "letter": "C",
+        "text": "Fix is written to the Comments field on any Incident associated with the problem, which is Active"
+      },
+      {
+        "letter": "D",
+        "text": "Fix is written to a draft Knowledge article"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600040,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 38,
+    "topic": 1,
+    "question": "Users with which role can Communicate a workaround or fix? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "itil_admin"
+      },
+      {
+        "letter": "B",
+        "text": "problem_coordinator"
+      },
+      {
+        "letter": "C",
+        "text": "problem_task_analyst"
+      },
+      {
+        "letter": "D",
+        "text": "problem_admin"
+      }
+    ],
+    "correctAnswer": "BD",
+    "suggestedAnswer": "BD",
+    "explanation": ""
+  },
+  {
+    "id": 600041,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 41,
+    "topic": 1,
+    "question": "Which capability provides visibility to data joined between multiple tables?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Database Views"
+      },
+      {
+        "letter": "B",
+        "text": "Metric Tables"
+      },
+      {
+        "letter": "C",
+        "text": "Published Reports"
+      },
+      {
+        "letter": "D",
+        "text": "Custom Tables"
+      },
+      {
+        "letter": "E",
+        "text": "Breakdown Sources"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600042,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 42,
+    "topic": 1,
+    "question": "On a Normal Change Model, what are some examples of the Model State Transitions that are defined for the Authorize state?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Authorize to Draft, Authorize to Assess, Authorize to Review"
+      },
+      {
+        "letter": "B",
+        "text": "Authorize to Implement, Authorize to Assess, Authorize to Review"
+      },
+      {
+        "letter": "C",
+        "text": "Authorize to Canceled, Authorize to New, Authorize to Scheduled"
+      },
+      {
+        "letter": "D",
+        "text": "Authorize to Scheduled, Authorize to Closed, Authorize to New"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600043,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 43,
+    "topic": 1,
+    "question": "What are the components of a Flow Action?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Inputs, Processes, Subprocesses, and Outputs"
+      },
+      {
+        "letter": "B",
+        "text": "Processes, Subprocess and Action Steps"
+      },
+      {
+        "letter": "C",
+        "text": "Inputs, Action Steps and Outputs"
+      },
+      {
+        "letter": "D",
+        "text": "Indexes, Processes and Outputs"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600044,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 44,
+    "topic": 1,
+    "question": "What are key relationships between Change and Release Management? (Choose three.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Release management application is required, to use the Change management application"
+      },
+      {
+        "letter": "B",
+        "text": "Change includes planning and approvals; Release includes building, testing and execution of changes"
+      },
+      {
+        "letter": "C",
+        "text": "A Release can contain one or more Changes"
+      },
+      {
+        "letter": "D",
+        "text": "A Change can contain one or more Releases"
+      },
+      {
+        "letter": "E",
+        "text": "Change management provides governance, which includes Release management"
+      }
+    ],
+    "correctAnswer": "BCE",
+    "suggestedAnswer": "BCE",
+    "explanation": ""
+  },
+  {
+    "id": 600045,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 45,
+    "topic": 1,
+    "question": "In release management, what controls the movement of the state from Scoping to Awaiting Approval?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Manual state selection"
+      },
+      {
+        "letter": "B",
+        "text": "Workflow"
+      },
+      {
+        "letter": "C",
+        "text": "State model"
+      },
+      {
+        "letter": "D",
+        "text": "Flow"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600046,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 46,
+    "topic": 1,
+    "question": "ServiceNow contains a resource with information about all services. It is used to support the sale and delivery of services to employees and customers. It includes information about deliverables, options, prices, delivery and performance targets.\nWhat is this resource called?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Service Portal"
+      },
+      {
+        "letter": "B",
+        "text": "Service Dashboard"
+      },
+      {
+        "letter": "C",
+        "text": "Service Map"
+      },
+      {
+        "letter": "D",
+        "text": "Service One Stop Shop"
+      },
+      {
+        "letter": "E",
+        "text": "Service Catalog"
+      }
+    ],
+    "correctAnswer": "E",
+    "suggestedAnswer": "E",
+    "explanation": ""
+  },
+  {
+    "id": 600047,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 47,
+    "topic": 1,
+    "question": "The ability to authorize requests is enabled using a role which requires a user license. What is this role?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "approver_user"
+      },
+      {
+        "letter": "B",
+        "text": "sn_approval_write"
+      },
+      {
+        "letter": "C",
+        "text": "sc_approver"
+      },
+      {
+        "letter": "D",
+        "text": "approver"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600048,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 48,
+    "topic": 1,
+    "question": "Released in Quebec, what tool enables the creation of templates for Catalog Items?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Template Builder"
+      },
+      {
+        "letter": "B",
+        "text": "Catalog Wizard"
+      },
+      {
+        "letter": "C",
+        "text": "Catalog Template Library"
+      },
+      {
+        "letter": "D",
+        "text": "Catalog Builder"
+      },
+      {
+        "letter": "E",
+        "text": "Template Management"
+      }
+    ],
+    "correctAnswer": "D",
+    "suggestedAnswer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 600049,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 49,
+    "topic": 1,
+    "question": "Your customer would like to add a field to the Something is Broken record producer form.\nWhich formatter would you use to add the field?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Form Designer"
+      },
+      {
+        "letter": "B",
+        "text": "Record Producer Form Designer"
+      },
+      {
+        "letter": "C",
+        "text": "Default Variables Editor"
+      },
+      {
+        "letter": "D",
+        "text": "Variable Designer"
+      },
+      {
+        "letter": "E",
+        "text": "Editor"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600050,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 50,
+    "topic": 1,
+    "question": "Which record type would you use for a View Company Policies link that would redirect to a Knowledge Article?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Knowledge Item"
+      },
+      {
+        "letter": "B",
+        "text": "Record Producer"
+      },
+      {
+        "letter": "C",
+        "text": "Content Item"
+      },
+      {
+        "letter": "D",
+        "text": "Order Guide"
+      },
+      {
+        "letter": "E",
+        "text": "Catalog Item"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600051,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 51,
+    "topic": 1,
+    "question": "Which role has the ability to configure and manage Incident Management properties?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "incident_admin"
+      },
+      {
+        "letter": "B",
+        "text": "itil"
+      },
+      {
+        "letter": "C",
+        "text": "itil_admin"
+      },
+      {
+        "letter": "D",
+        "text": "incident_manager"
+      }
+    ],
+    "correctAnswer": "D",
+    "suggestedAnswer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 600052,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 52,
+    "topic": 1,
+    "question": "Which of the following options can a survey administrator define on an individual survey? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The ability for end users to decline survey assignments"
+      },
+      {
+        "letter": "B",
+        "text": "Number of survey reminder notifications"
+      },
+      {
+        "letter": "C",
+        "text": "Trigger conditions"
+      },
+      {
+        "letter": "D",
+        "text": "Anonymize responses"
+      }
+    ],
+    "correctAnswer": "CD",
+    "suggestedAnswer": "CD",
+    "explanation": ""
+  },
+  {
+    "id": 600053,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 53,
+    "topic": 1,
+    "question": "How do you define the content that is tracked and displayed in all Incident record activity streams?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Configure the Activity stream client script"
+      },
+      {
+        "letter": "B",
+        "text": "Configure the incident form design"
+      },
+      {
+        "letter": "C",
+        "text": "Configure the dictionary entry for the Activity stream"
+      },
+      {
+        "letter": "D",
+        "text": "Configure the available fields from the Activity stream filter"
+      }
+    ],
+    "correctAnswer": "D",
+    "suggestedAnswer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 600054,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 54,
+    "topic": 1,
+    "question": "Under what circumstances, should you use the Communicate workaround Related Link on the Problem record?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The workaround is helpful information for the Callers on the Problem's related Incidents (open)"
+      },
+      {
+        "letter": "B",
+        "text": "The workaround should be published to a knowledge article, visible from the portal"
+      },
+      {
+        "letter": "C",
+        "text": "The workaround is helpful information for the members of the Problem's Assignment Group"
+      },
+      {
+        "letter": "D",
+        "text": "The workaround is helpful information for the members of the Problem's Work notes list"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600055,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 55,
+    "topic": 1,
+    "question": "Which table stores incident categories and subcategories?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Category [sys_category]"
+      },
+      {
+        "letter": "B",
+        "text": "Task Category [task_category]"
+      },
+      {
+        "letter": "C",
+        "text": "Choice [sys_choice]"
+      },
+      {
+        "letter": "D",
+        "text": "Incident [incident]"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600056,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 56,
+    "topic": 1,
+    "question": "Where are the timeframe conditions for sending an SLA breach warning notification defined?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "SLA definition record"
+      },
+      {
+        "letter": "B",
+        "text": "Default SLA flow"
+      },
+      {
+        "letter": "C",
+        "text": "SLA Properties application"
+      },
+      {
+        "letter": "D",
+        "text": "SLA trigger conditions"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600057,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 57,
+    "topic": 1,
+    "question": "Your customer wants to give secure access to business users to view problem records and reports for the products they support. When you install the ITSM roles plugin, what additional problem role is installed to support this requirement?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "sn_business_user"
+      },
+      {
+        "letter": "B",
+        "text": "sn_problem_read"
+      },
+      {
+        "letter": "C",
+        "text": "sn_service_owner"
+      },
+      {
+        "letter": "D",
+        "text": "sn_problem_write"
+      },
+      {
+        "letter": "E",
+        "text": "sn_problem_business_user"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600058,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 58,
+    "topic": 1,
+    "question": "A new Problem Coordinator accidentally created several problem investigations that need to be deleted.\nWhat role is required to delete a problem record?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "sn_problem_delete"
+      },
+      {
+        "letter": "B",
+        "text": "itil_manager"
+      },
+      {
+        "letter": "C",
+        "text": "problem_manager"
+      },
+      {
+        "letter": "D",
+        "text": "problem_admin"
+      },
+      {
+        "letter": "E",
+        "text": "problem_coordinator"
+      }
+    ],
+    "correctAnswer": "D",
+    "suggestedAnswer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 600059,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 59,
+    "topic": 1,
+    "question": "A tester has submitted a bug report, because at no point in the Problem lifecycle, does the Create Known Error article link appear under Related Links. Also, they notice there is no Known Error knowledge base in the instance.\nWhat might be the cause of this?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The Problem Management Best Practice - Madrid - Knowledge Integration plugin has not been activated"
+      },
+      {
+        "letter": "B",
+        "text": "The customer did not pay the bill for Knowledge management"
+      },
+      {
+        "letter": "C",
+        "text": "Tester is not impersonating Problem Coordinator"
+      },
+      {
+        "letter": "D",
+        "text": "The sn_known_error_write role is required to see the Create Known Error article link"
+      },
+      {
+        "letter": "E",
+        "text": "The requirement was not in the stories"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600060,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 60,
+    "topic": 1,
+    "question": "Which Agent workspace feature gives agents automatic search results that show possible solutions for records they open?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Chat Bot"
+      },
+      {
+        "letter": "B",
+        "text": "Related Search Results"
+      },
+      {
+        "letter": "C",
+        "text": "Knowledge Bases"
+      },
+      {
+        "letter": "D",
+        "text": "Intelligent Agent"
+      },
+      {
+        "letter": "E",
+        "text": "Agent Assist"
+      }
+    ],
+    "correctAnswer": "E",
+    "suggestedAnswer": "E",
+    "explanation": ""
+  },
+  {
+    "id": 600061,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 61,
+    "topic": 1,
+    "question": "What defines the required approvals and the associated conditions for a change model?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "A change approval policy"
+      },
+      {
+        "letter": "B",
+        "text": "A change model's state transitions"
+      },
+      {
+        "letter": "C",
+        "text": "A change model approval definition"
+      },
+      {
+        "letter": "D",
+        "text": "A change approval lifecycle flow"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600062,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 62,
+    "topic": 1,
+    "question": "Which field from the configuration item will automatically populate in the Assignment group field of an incident record?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Managed by"
+      },
+      {
+        "letter": "B",
+        "text": "Support group"
+      },
+      {
+        "letter": "C",
+        "text": "Approval group"
+      },
+      {
+        "letter": "D",
+        "text": "Change group"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600063,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 63,
+    "topic": 1,
+    "question": "Which module is a useful starting point for a manager to view current state operational information for Incident management?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "CMDB Health Dashboard"
+      },
+      {
+        "letter": "B",
+        "text": "Incident > Overview"
+      },
+      {
+        "letter": "C",
+        "text": "Manager Workspace"
+      },
+      {
+        "letter": "D",
+        "text": "Critical Incidents Map"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600064,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 64,
+    "topic": 1,
+    "question": "Which organizational role is responsible for the overall administrative capabilities of a portfolio?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Service Manager"
+      },
+      {
+        "letter": "B",
+        "text": "Portfolio Manager"
+      },
+      {
+        "letter": "C",
+        "text": "Portfolio Owner"
+      },
+      {
+        "letter": "D",
+        "text": "Service Owner"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600065,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 65,
+    "topic": 1,
+    "question": "What defines which catalog items, and in what order, are included in an Order Guide?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Order guide template"
+      },
+      {
+        "letter": "B",
+        "text": "Rules"
+      },
+      {
+        "letter": "C",
+        "text": "Variable sets"
+      },
+      {
+        "letter": "D",
+        "text": "UI policies"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600066,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 66,
+    "topic": 1,
+    "question": "In what table are Change records stored?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Change [change_task]"
+      },
+      {
+        "letter": "B",
+        "text": "Change Request [rfc]"
+      },
+      {
+        "letter": "C",
+        "text": "Change Request [change_request]"
+      },
+      {
+        "letter": "D",
+        "text": "Change [change]"
+      },
+      {
+        "letter": "E",
+        "text": "Change [task_change]"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600067,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 67,
+    "topic": 1,
+    "question": "Risk is configured by default, to calculate Risk = High for a change that is scheduled with only 3 days lead time. Your customer’s change policy requires that changes be requested with 5 days lead time.\nHow would you satisfy this requirement?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Update the Risk Property for Insufficient lead time"
+      },
+      {
+        "letter": "B",
+        "text": "Update the Risk Assessment Matrix for Insufficient lead time"
+      },
+      {
+        "letter": "C",
+        "text": "Update the Calculate Risk UI Action"
+      },
+      {
+        "letter": "D",
+        "text": "Update the Risk Matrix for insufficient lead time"
+      },
+      {
+        "letter": "E",
+        "text": "Update the Risk Condition for Insufficient lead time"
+      }
+    ],
+    "correctAnswer": "E",
+    "suggestedAnswer": "E",
+    "explanation": ""
+  },
+  {
+    "id": 600068,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 68,
+    "topic": 1,
+    "question": "How are Releases related to Projects?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Project tasks and Release tasks are interchangeable"
+      },
+      {
+        "letter": "B",
+        "text": "Projects can be part of one or more releases"
+      },
+      {
+        "letter": "C",
+        "text": "Project features are components of a release"
+      },
+      {
+        "letter": "D",
+        "text": "Projects need to be completed before releases can be defined"
+      },
+      {
+        "letter": "E",
+        "text": "Projects are used to do root cause analysis for releases"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600069,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 69,
+    "topic": 1,
+    "question": "What baseline Change Flows support the baseline Normal Change model?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Change - Normal - Assess, Change - Normal - Authorize, Change - Normal - Implement Change - Implementation tasks"
+      },
+      {
+        "letter": "B",
+        "text": "Change - Normal - New, Change - Normal - Review, Change - Normal - Close, Change - Implementation tasks"
+      },
+      {
+        "letter": "C",
+        "text": "Change - Normal - New, Change - Normal - Assess, Change - Normal - Implement, Change - Implementation tasks"
+      },
+      {
+        "letter": "D",
+        "text": "Change - Normal - Assess, Change - Normal - Authorize, Change - Normal - Close, Change - Implementation tasks"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600070,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 70,
+    "topic": 1,
+    "question": "Which of the following Change Task Types are available by default? (Choose three.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Planning"
+      },
+      {
+        "letter": "B",
+        "text": "Testing"
+      },
+      {
+        "letter": "C",
+        "text": "Review"
+      },
+      {
+        "letter": "D",
+        "text": "Deployment"
+      },
+      {
+        "letter": "E",
+        "text": "Verification"
+      }
+    ],
+    "correctAnswer": "ABC",
+    "suggestedAnswer": "ABC",
+    "explanation": ""
+  },
+  {
+    "id": 600071,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 71,
+    "topic": 1,
+    "question": "In the baseline Change - Normal model how can Change Tasks be added? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Automatically via the Change - Implementation subflow"
+      },
+      {
+        "letter": "B",
+        "text": "Manually by the user during New, Assess, and Authorized states"
+      },
+      {
+        "letter": "C",
+        "text": "Automatically depending on the category selected on the Change Request"
+      },
+      {
+        "letter": "D",
+        "text": "Manually by the user during all states, except Closed or Canceled"
+      }
+    ],
+    "correctAnswer": "AD",
+    "suggestedAnswer": "AD",
+    "explanation": ""
+  },
+  {
+    "id": 600072,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 72,
+    "topic": 1,
+    "question": "In the baseline Change - Normal model, when the Change request goes to the Review state, what happens to the implementation and testing tasks, if they have not been closed.",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "They are automatically canceled"
+      },
+      {
+        "letter": "B",
+        "text": "They are automatically closed"
+      },
+      {
+        "letter": "C",
+        "text": "They are automatically assigned to the Change assignee and closed"
+      },
+      {
+        "letter": "D",
+        "text": "An error displays, requiring that the Tasks be closed before moving to Review"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600073,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 73,
+    "topic": 1,
+    "question": "On the Unauthorized Change Properties module what can you configure? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Enable/Disable creation of Unauthorized changes"
+      },
+      {
+        "letter": "B",
+        "text": "Maximum number of unauthorized change records for a CI"
+      },
+      {
+        "letter": "C",
+        "text": "Unauthorized Change Dashboard"
+      },
+      {
+        "letter": "D",
+        "text": "CI classes to monitor"
+      }
+    ],
+    "correctAnswer": "AD",
+    "suggestedAnswer": "AD",
+    "explanation": ""
+  },
+  {
+    "id": 600074,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 74,
+    "topic": 1,
+    "question": "How do you describe the relationship between a Knowledge article and a Knowledge base category?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Articles can only be published to one category"
+      },
+      {
+        "letter": "B",
+        "text": "Articles must be published to at least one category"
+      },
+      {
+        "letter": "C",
+        "text": "Articles must be approved by the selected category owner"
+      },
+      {
+        "letter": "D",
+        "text": "Articles can be published to a category and subcategory"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600075,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 75,
+    "topic": 1,
+    "question": "What are the different ways a user can provide feedback on a knowledge article? (Choose four.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "10 Star scale"
+      },
+      {
+        "letter": "B",
+        "text": "Comment on Article"
+      },
+      {
+        "letter": "C",
+        "text": "Helpful?"
+      },
+      {
+        "letter": "D",
+        "text": "Flag Article"
+      },
+      {
+        "letter": "E",
+        "text": "5 Star scale"
+      },
+      {
+        "letter": "F",
+        "text": "Pin Article"
+      }
+    ],
+    "correctAnswer": "BCDE",
+    "suggestedAnswer": "BCDE",
+    "explanation": ""
+  },
+  {
+    "id": 600076,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 76,
+    "topic": 1,
+    "question": "When using Agent assist in the Agent workspace, what are examples of possible solutions can be automatically searched and displayed? (Choose five.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Runbook Actions"
+      },
+      {
+        "letter": "B",
+        "text": "Knowledge"
+      },
+      {
+        "letter": "C",
+        "text": "SQL Queries"
+      },
+      {
+        "letter": "D",
+        "text": "Problems"
+      },
+      {
+        "letter": "E",
+        "text": "Changes"
+      },
+      {
+        "letter": "F",
+        "text": "Cases"
+      },
+      {
+        "letter": "G",
+        "text": "Incidents"
+      }
+    ],
+    "correctAnswer": "BDEFG",
+    "suggestedAnswer": "BDEFG",
+    "explanation": ""
+  },
+  {
+    "id": 600077,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 77,
+    "topic": 1,
+    "question": "What would you use to define a common grouping of configuration items such as all web servers in Miami?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "CI class"
+      },
+      {
+        "letter": "B",
+        "text": "Dependent group"
+      },
+      {
+        "letter": "C",
+        "text": "CSDM component group"
+      },
+      {
+        "letter": "D",
+        "text": "Dynamic CI group"
+      }
+    ],
+    "correctAnswer": "D",
+    "suggestedAnswer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 600078,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 78,
+    "topic": 1,
+    "question": "After publishing an Item via Catalog Builder, the associated update set is set to which state?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "In progress"
+      },
+      {
+        "letter": "B",
+        "text": "Complete"
+      },
+      {
+        "letter": "C",
+        "text": "New"
+      },
+      {
+        "letter": "D",
+        "text": "Published"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600079,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 80,
+    "topic": 1,
+    "question": "Which platform role can create service portfolios and taxonomy nodes?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "portfolio_viewer"
+      },
+      {
+        "letter": "B",
+        "text": "portfolio_admin"
+      },
+      {
+        "letter": "C",
+        "text": "portfolio_manager"
+      },
+      {
+        "letter": "D",
+        "text": "portfolio_editor"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600080,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 82,
+    "topic": 1,
+    "question": "Which of these can be associated with a service within the service portfolio taxonomy?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Node layer"
+      },
+      {
+        "letter": "B",
+        "text": "Node"
+      },
+      {
+        "letter": "C",
+        "text": "Node level"
+      },
+      {
+        "letter": "D",
+        "text": "Leaf node"
+      }
+    ],
+    "correctAnswer": "D",
+    "suggestedAnswer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 600081,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 79,
+    "topic": 1,
+    "question": "When using the Knowledge - instant Retire workflow, how does the Valid to date enact a Knowledge article?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "On Valid to date, article is automatically retired"
+      },
+      {
+        "letter": "B",
+        "text": "On Valid to date, retire notification is sent to the Knowledge article author"
+      },
+      {
+        "letter": "C",
+        "text": "On Valid to date, retire notification is sent to the Knowledge base owner"
+      },
+      {
+        "letter": "D",
+        "text": "On Valid to date, the article is archived"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600082,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 81,
+    "topic": 1,
+    "question": "In the ServiceNow native platform, the service catalog can be accessed via the Self-Service > Service Catalog module. Your customer wants to make modifications to this home page, to add, remove and re-arrange the categories.\nUsers with what roles can make these edits? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "catalog_admin"
+      },
+      {
+        "letter": "B",
+        "text": "sc_catalog_admin"
+      },
+      {
+        "letter": "C",
+        "text": "catalog_editor"
+      },
+      {
+        "letter": "D",
+        "text": "sn_catalog_homepage_write"
+      },
+      {
+        "letter": "E",
+        "text": "admin"
+      }
+    ],
+    "correctAnswer": "AE",
+    "suggestedAnswer": "AE",
+    "explanation": ""
+  },
+  {
+    "id": 600083,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 83,
+    "topic": 1,
+    "question": "What would you use to create a New Hire Employee request which would allow you to order your workstation and company mobile?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Knowledge item"
+      },
+      {
+        "letter": "B",
+        "text": "Record Producer"
+      },
+      {
+        "letter": "C",
+        "text": "Catalog Item"
+      },
+      {
+        "letter": "D",
+        "text": "Order Guide"
+      },
+      {
+        "letter": "E",
+        "text": "Content Item"
+      }
+    ],
+    "correctAnswer": "D",
+    "suggestedAnswer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 600084,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 84,
+    "topic": 1,
+    "question": "Which tool allows process owners to use natural language to automate approvals, tasks, notifications and other record operations with little to no code?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Workflow Mapper"
+      },
+      {
+        "letter": "B",
+        "text": "Workflow Manager"
+      },
+      {
+        "letter": "C",
+        "text": "Flow Designer"
+      },
+      {
+        "letter": "D",
+        "text": "Flow Dashboard"
+      },
+      {
+        "letter": "E",
+        "text": "Process Designer"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600085,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 85,
+    "topic": 1,
+    "question": "What process is responsible for defining and managing the lifecycle of all catalog items, by producing and maintaining the services in the catalog and ensuring that a central, accurate, and consistent source of data is provided?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Service portfolio management"
+      },
+      {
+        "letter": "B",
+        "text": "Catalog item management"
+      },
+      {
+        "letter": "C",
+        "text": "Service mapping"
+      },
+      {
+        "letter": "D",
+        "text": "Service catalog management"
+      }
+    ],
+    "correctAnswer": "D",
+    "suggestedAnswer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 600086,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 86,
+    "topic": 1,
+    "question": "When using the Email Client, what is the difference between an Email Template and a Quick Message?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Email Templates are like forms that can be sent to the caller for completion; Quick Messages are primarily used by the Chat Bot"
+      },
+      {
+        "letter": "B",
+        "text": "Email Template is defined and automatically applied when the email form launches; Quick Messages are defined and then can be manually applied by the user"
+      },
+      {
+        "letter": "C",
+        "text": "Email Templates are included with ITSM; Quick Messages are new with Machine Learning"
+      },
+      {
+        "letter": "D",
+        "text": "Email templates are defined by users with admin role; Quick Messages are defined by users with quick_message_admin role"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600087,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 87,
+    "topic": 1,
+    "question": "Your customer wants incidents to close automatically 7 days after the incident is resolved. How do you meet this requirement? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Modify the Incident Lifecycle flow to trigger from the Resolved date instead of the Updated date"
+      },
+      {
+        "letter": "B",
+        "text": "Update the incident_close UI action script"
+      },
+      {
+        "letter": "C",
+        "text": "From the Incident Properties application, set Enable auto closure of incidents based on Resolution date to Yes"
+      },
+      {
+        "letter": "D",
+        "text": "Modify the Incident Lifecycle flow to expire after 7 days"
+      }
+    ],
+    "correctAnswer": "AC",
+    "suggestedAnswer": "AC",
+    "explanation": ""
+  },
+  {
+    "id": 600088,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 88,
+    "topic": 1,
+    "question": "What tools are available to the assignee to help resolve an Incident? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Known Errors"
+      },
+      {
+        "letter": "B",
+        "text": "Resolutions from similar incidents"
+      },
+      {
+        "letter": "C",
+        "text": "CI Class Manager"
+      },
+      {
+        "letter": "D",
+        "text": "Incident Overview Dashboard"
+      },
+      {
+        "letter": "E",
+        "text": "Enterprise CMDB Dashboard"
+      }
+    ],
+    "correctAnswer": "AB",
+    "suggestedAnswer": "AB",
+    "explanation": ""
+  },
+  {
+    "id": 600089,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 89,
+    "topic": 1,
+    "question": "Your customer wants to use the Service Catalog to generate task-based records for end-user inquiries. What Service Catalog capability can you use to generate these records?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Execution Plans"
+      },
+      {
+        "letter": "B",
+        "text": "Content Items"
+      },
+      {
+        "letter": "C",
+        "text": "Catalog Items"
+      },
+      {
+        "letter": "D",
+        "text": "Record Producers"
+      }
+    ],
+    "correctAnswer": "D",
+    "suggestedAnswer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 600090,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 90,
+    "topic": 1,
+    "question": "Which type of catalog item may be found in a Service Catalog?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Requested Items"
+      },
+      {
+        "letter": "B",
+        "text": "Order guides"
+      },
+      {
+        "letter": "C",
+        "text": "Categories"
+      },
+      {
+        "letter": "D",
+        "text": "Execution Plans"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600091,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 91,
+    "topic": 1,
+    "question": "Your implementation team has a new Business Analyst. They will be attending their first Service Catalog workshop and will be responsible for capturing notes and decisions from the workshop.\nWhat Now Create assets do you recommend they review, to prepare? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Service Catalog and Request Mgmt - Workshop Preparation Guide"
+      },
+      {
+        "letter": "B",
+        "text": "Service Catalog and Request Mgmt - Process Guide"
+      },
+      {
+        "letter": "C",
+        "text": "IT Service Management - Typical Challenges and Remediation"
+      },
+      {
+        "letter": "D",
+        "text": "ITSM - Business Outcomes and Corresponding KPIs"
+      }
+    ],
+    "correctAnswer": "AB",
+    "suggestedAnswer": "AB",
+    "explanation": ""
+  },
+  {
+    "id": 600092,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 92,
+    "topic": 1,
+    "question": "Which of the following cannot be defined or set through a Catalog UI Policy?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Setting a variable to mandatory"
+      },
+      {
+        "letter": "B",
+        "text": "Apply a requirement to all form views"
+      },
+      {
+        "letter": "C",
+        "text": "Setting a catalog category to visible"
+      },
+      {
+        "letter": "D",
+        "text": "Setting a variable to read-only"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600093,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 93,
+    "topic": 1,
+    "question": "Which role would give you access to the CI Class Manager?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "ecmdb_admin"
+      },
+      {
+        "letter": "B",
+        "text": "ecmdb"
+      },
+      {
+        "letter": "C",
+        "text": "class_manager"
+      },
+      {
+        "letter": "D",
+        "text": "sn_class_manager"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600094,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 94,
+    "topic": 1,
+    "question": "What module do you use to change the setting for the time between incident Resolution and Closure?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "ITSM Properties"
+      },
+      {
+        "letter": "B",
+        "text": "System Settings"
+      },
+      {
+        "letter": "C",
+        "text": "Incident Settings"
+      },
+      {
+        "letter": "D",
+        "text": "Incident Properties"
+      },
+      {
+        "letter": "E",
+        "text": "Resolution Properties"
+      }
+    ],
+    "correctAnswer": "D",
+    "suggestedAnswer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 600095,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 95,
+    "topic": 1,
+    "question": "By default, when using Inbound actions, what happens if an email is received which has an Incident watermark?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Incident SLA clock is un-paused"
+      },
+      {
+        "letter": "B",
+        "text": "Incident record is updated, per the action's script"
+      },
+      {
+        "letter": "C",
+        "text": "Auto-reply sent to sender, recommending they use Portal chat"
+      },
+      {
+        "letter": "D",
+        "text": "Incident record is re-set to state = attention required"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600096,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 96,
+    "topic": 1,
+    "question": "Which of the following objects on the Shopping Cart Widget can be displayed or hidden using Maintain Cart Layouts settings? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Quantity"
+      },
+      {
+        "letter": "B",
+        "text": "Requested by"
+      },
+      {
+        "letter": "C",
+        "text": "Price"
+      },
+      {
+        "letter": "D",
+        "text": "Shipping Address"
+      }
+    ],
+    "correctAnswer": "AC",
+    "suggestedAnswer": "AC",
+    "explanation": ""
+  },
+  {
+    "id": 600097,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 97,
+    "topic": 1,
+    "question": "Your customer wants a catalog to contain two items:\n1. A request with 1 approval and 2 fulfillment tasks\n2. A link to a knowledge article\nWhat type of item would you use to satisfy the requirement for the Construction request?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Catalog Item"
+      },
+      {
+        "letter": "B",
+        "text": "Content Item"
+      },
+      {
+        "letter": "C",
+        "text": "Record Producer"
+      },
+      {
+        "letter": "D",
+        "text": "Order Guide"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600098,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 98,
+    "topic": 1,
+    "question": "Your customer is using the baseline Create Incident Catalog Item and would like to add a few additional input fields. How should you update the catalog item?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Edit in Catalog Item Designer"
+      },
+      {
+        "letter": "B",
+        "text": "Edit in Item Designer"
+      },
+      {
+        "letter": "C",
+        "text": "Edit in Catalog Builder"
+      },
+      {
+        "letter": "D",
+        "text": "Edit in Form Designer"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600099,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 99,
+    "topic": 1,
+    "question": "When building multiple catalog items, which components would you evaluate for consolidation and re-use? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Sets of Variables"
+      },
+      {
+        "letter": "B",
+        "text": "Entitlements"
+      },
+      {
+        "letter": "C",
+        "text": "Icons"
+      },
+      {
+        "letter": "D",
+        "text": "Flows and Subflows"
+      }
+    ],
+    "correctAnswer": "AD",
+    "suggestedAnswer": "AD",
+    "explanation": ""
+  },
+  {
+    "id": 600100,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 100,
+    "topic": 1,
+    "question": "Which record type would you use for a Computer request?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Record Producer"
+      },
+      {
+        "letter": "B",
+        "text": "Catalog Item"
+      },
+      {
+        "letter": "C",
+        "text": "Content Item"
+      },
+      {
+        "letter": "D",
+        "text": "Order Guide"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600101,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 101,
+    "topic": 1,
+    "question": "Which service types can be managed through the scope of Service Portfolio Management? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Application service"
+      },
+      {
+        "letter": "B",
+        "text": "Technical service"
+      },
+      {
+        "letter": "C",
+        "text": "Business service"
+      },
+      {
+        "letter": "D",
+        "text": "Mobile service"
+      }
+    ],
+    "correctAnswer": "BC",
+    "suggestedAnswer": "BC",
+    "explanation": ""
+  },
+  {
+    "id": 600102,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 102,
+    "topic": 1,
+    "question": "Which is the process responsible for delivering items that have been ordered from a Service Catalog?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Service Catalog Management"
+      },
+      {
+        "letter": "B",
+        "text": "Catalog Workflows"
+      },
+      {
+        "letter": "C",
+        "text": "Catalog Fulfillment"
+      },
+      {
+        "letter": "D",
+        "text": "Catalog Item Design"
+      },
+      {
+        "letter": "E",
+        "text": "Request Management"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600103,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 103,
+    "topic": 1,
+    "question": "Where is the definition of what is provided, or not provided, for a service defined?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Vendor service agreements"
+      },
+      {
+        "letter": "B",
+        "text": "Service scope"
+      },
+      {
+        "letter": "C",
+        "text": "Service contracts"
+      },
+      {
+        "letter": "D",
+        "text": "Service limitations"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600104,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 104,
+    "topic": 1,
+    "question": "When using Catalog Builder, what can be built using templates? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Content items"
+      },
+      {
+        "letter": "B",
+        "text": "Catalog items"
+      },
+      {
+        "letter": "C",
+        "text": "Knowledge articles"
+      },
+      {
+        "letter": "D",
+        "text": "Order guides"
+      },
+      {
+        "letter": "E",
+        "text": "Record producers"
+      }
+    ],
+    "correctAnswer": "BE",
+    "suggestedAnswer": "BE",
+    "explanation": ""
+  },
+  {
+    "id": 600105,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 105,
+    "topic": 1,
+    "question": "If a change model has Write roles AND Can write defined, which users have the ability to modify the change model record? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Users with the itil_admin role"
+      },
+      {
+        "letter": "B",
+        "text": "Users with admin role"
+      },
+      {
+        "letter": "C",
+        "text": "Users that have the Write role(s) OR that match the Can write user criteria"
+      },
+      {
+        "letter": "D",
+        "text": "Users with sn_change_write role"
+      },
+      {
+        "letter": "E",
+        "text": "Users that have the Write role(s) AND match the Can write user criteria"
+      }
+    ],
+    "correctAnswer": "BE",
+    "suggestedAnswer": "BE",
+    "explanation": ""
+  },
+  {
+    "id": 600106,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 106,
+    "topic": 1,
+    "question": "Your customer wants to use Incident Tasks on Incident records. But for efficiency reasons, they want to automatically close all Incident Tasks when the parent Incident is closed or canceled. How could you meet this requirement? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "On Incident Properties, for Autoclose Incident Tasks, select Yes"
+      },
+      {
+        "letter": "B",
+        "text": "Edit system property com.snc.incident.autoclose.basedon.resolved_at"
+      },
+      {
+        "letter": "C",
+        "text": "On Incident Properties, for Close open Incident Tasks when Incident is closed or canceled, select Yes"
+      },
+      {
+        "letter": "D",
+        "text": "Enable system property com.snc.incident.incident_task.closure"
+      }
+    ],
+    "correctAnswer": "CD",
+    "suggestedAnswer": "CD",
+    "explanation": ""
+  },
+  {
+    "id": 600107,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 107,
+    "topic": 1,
+    "question": "Incident management includes limited functionality for what advanced reporting capability?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Analytics Dashboards"
+      },
+      {
+        "letter": "B",
+        "text": "Performance Analytics"
+      },
+      {
+        "letter": "C",
+        "text": "Machine Learning Metrics"
+      },
+      {
+        "letter": "D",
+        "text": "KPI Reports"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600108,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 108,
+    "topic": 1,
+    "question": "Your client indicates they would like a way to designate VIP callers on an incident form. How would you accomplish this?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "VIP Flag dictionary entry"
+      },
+      {
+        "letter": "B",
+        "text": "VIP Flash action script"
+      },
+      {
+        "letter": "C",
+        "text": "VIP Flag field style"
+      },
+      {
+        "letter": "D",
+        "text": "VIP Flag reference decorator"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600109,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 109,
+    "topic": 1,
+    "question": "What happens if an agent hovers over the reference icon next to the caller field on an incident record and there is not a sys_popup view defined for the [sys_user] table?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The default view of the User form is displayed"
+      },
+      {
+        "letter": "B",
+        "text": "An error is displayed"
+      },
+      {
+        "letter": "C",
+        "text": "Only dot-walked fields will be displayed"
+      },
+      {
+        "letter": "D",
+        "text": "There will be no reference icon if there is no sys_popup defined"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600110,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 110,
+    "topic": 1,
+    "question": "If the Assignment group is empty on an incident record, what happens when an agent that is a member of multiple user groups clicks the Assign to me UI action?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "An error is displayed indicating the agent must manually assign the incident"
+      },
+      {
+        "letter": "B",
+        "text": "The agent is prompted to select the Assignment group"
+      },
+      {
+        "letter": "C",
+        "text": "The Assignment group field automatically populates with the agent's primary group"
+      },
+      {
+        "letter": "D",
+        "text": "The Assignment group field will not populate"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600111,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 111,
+    "topic": 1,
+    "question": "What are the different ways a user can provide feedback on a knowledge article? (Choose four.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Helpful?"
+      },
+      {
+        "letter": "B",
+        "text": "Flag Article"
+      },
+      {
+        "letter": "C",
+        "text": "5 Star scale"
+      },
+      {
+        "letter": "D",
+        "text": "10 Star scale"
+      },
+      {
+        "letter": "E",
+        "text": "Comment on Article"
+      },
+      {
+        "letter": "F",
+        "text": "Pin Article"
+      }
+    ],
+    "correctAnswer": "ABCE",
+    "suggestedAnswer": "ABCE",
+    "explanation": ""
+  },
+  {
+    "id": 600112,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 112,
+    "topic": 1,
+    "question": "What tools are available to the assignee to help resolve an Incident? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Knowledge Articles"
+      },
+      {
+        "letter": "B",
+        "text": "Workarounds"
+      },
+      {
+        "letter": "C",
+        "text": "CI Class Manager"
+      },
+      {
+        "letter": "D",
+        "text": "Incident Overview Dashboard"
+      },
+      {
+        "letter": "E",
+        "text": "Enterprise CMDB Dashboard"
+      }
+    ],
+    "correctAnswer": "AB",
+    "suggestedAnswer": "AB",
+    "explanation": ""
+  },
+  {
+    "id": 600113,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 113,
+    "topic": 1,
+    "question": "Where should an admin go to view all of the search queries entered by users in the knowledge search?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Knowledge queries application"
+      },
+      {
+        "letter": "B",
+        "text": "[kb_view] table"
+      },
+      {
+        "letter": "C",
+        "text": "[kb_feedback] table"
+      },
+      {
+        "letter": "D",
+        "text": "Search logs application"
+      }
+    ],
+    "correctAnswer": "D",
+    "suggestedAnswer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 600114,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 114,
+    "topic": 1,
+    "question": "Which of the following catalog client script methods will modify the choice list options available to an end user on a catalog item?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "onLaunch"
+      },
+      {
+        "letter": "B",
+        "text": "onLoad"
+      },
+      {
+        "letter": "C",
+        "text": "onSubmit"
+      },
+      {
+        "letter": "D",
+        "text": "onSave"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600115,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 115,
+    "topic": 1,
+    "question": "Which property on an order guide will pass variables from one item to another item with equivalent variables?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Waterfall Variables"
+      },
+      {
+        "letter": "B",
+        "text": "Cascade Variables"
+      },
+      {
+        "letter": "C",
+        "text": "Share Variables"
+      },
+      {
+        "letter": "D",
+        "text": "Mirror Variables"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600116,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 116,
+    "topic": 1,
+    "question": "Given the class structure shown below, which types of CIs will be included in a report run against the cmdb_ci_computer table?",
+    "imageUrl": "https://img.examtopics.com/cis-itsm/image1.png",
+    "imageAlt": "Optional CIS-ITSM question image",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Just CIs defined directly in cmdb_ci_computer"
+      },
+      {
+        "letter": "B",
+        "text": "CIs defined directly in cmdb_ci_computer and all parent classes"
+      },
+      {
+        "letter": "C",
+        "text": "CIs defined directly in cmdb_ci_computer and all child classes"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600117,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 117,
+    "topic": 1,
+    "question": "Your customer has built a mature knowledge base, with articles targeted to internal audiences -which are technical. Other articles are written for end users, with simple instructions. From the Incident form, the agents would like to be able to identify which articles are visible to the callers What feature would you use, to satisfy this requirement?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Internal/External Highlighting"
+      },
+      {
+        "letter": "B",
+        "text": "Search as User"
+      },
+      {
+        "letter": "C",
+        "text": "Show User Viewable"
+      },
+      {
+        "letter": "D",
+        "text": "User Only View"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600118,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 118,
+    "topic": 1,
+    "question": "Which catalog property allows users to save partially-completed requests to complete and submit at a later time?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Edit cart layout"
+      },
+      {
+        "letter": "B",
+        "text": "Enable wish list"
+      },
+      {
+        "letter": "C",
+        "text": "Enable cart save"
+      },
+      {
+        "letter": "D",
+        "text": "User partial save"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600119,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 119,
+    "topic": 1,
+    "question": "Once a Catalog Item has been requested, what mechanism determines the approvals, and tasks that are triggered in the application?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Processes"
+      },
+      {
+        "letter": "B",
+        "text": "Flows"
+      },
+      {
+        "letter": "C",
+        "text": "Procedures"
+      },
+      {
+        "letter": "D",
+        "text": "Actions"
+      },
+      {
+        "letter": "E",
+        "text": "Scripts"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600120,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 120,
+    "topic": 1,
+    "question": "Unless there are particular security requirements, what role is given to users that perform request fulfillment work?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "itil"
+      },
+      {
+        "letter": "B",
+        "text": "task_worker"
+      },
+      {
+        "letter": "C",
+        "text": "sc_fulfiller"
+      },
+      {
+        "letter": "D",
+        "text": "catalog_fulfiller"
+      },
+      {
+        "letter": "E",
+        "text": "fulfiller"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600121,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 121,
+    "topic": 1,
+    "question": "What is the Business Rule that triggers automatic group assignment on Incident, Problem or Change requests?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Populate Assignment Group based on CI/SO"
+      },
+      {
+        "letter": "B",
+        "text": "Auto-populate ITSM Assignment Groups"
+      },
+      {
+        "letter": "C",
+        "text": "ITSM Assignment Lookup Rule"
+      },
+      {
+        "letter": "D",
+        "text": "Automatic Assignment for ITSM"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600122,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 122,
+    "topic": 1,
+    "question": "In the CAB workbench, what are some ways the CAB manager can identify the Change requests to be added to a particular meeting agenda? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Change requests meeting different conditions, like Risk level or Type"
+      },
+      {
+        "letter": "B",
+        "text": "Change requests planned within a certain date range"
+      },
+      {
+        "letter": "C",
+        "text": "Use any of the options on the Agenda Criteria Tab"
+      },
+      {
+        "letter": "D",
+        "text": "Change requests for a certain Change Flow Definition"
+      }
+    ],
+    "correctAnswer": "AB",
+    "suggestedAnswer": "AB",
+    "explanation": ""
+  },
+  {
+    "id": 600123,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 123,
+    "topic": 1,
+    "question": "A change user complains that with the new Preapproved tab, they have to search through many options to find the Reboot Windows Server change. Since they use this change several times per day, it is inconvenient. What should you suggest to make it easier for the change user?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Use the Pin feature"
+      },
+      {
+        "letter": "B",
+        "text": "Make a Favorite"
+      },
+      {
+        "letter": "C",
+        "text": "Use the keyword search"
+      },
+      {
+        "letter": "D",
+        "text": "Drag the change tile to the Navigation pane"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600124,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 124,
+    "topic": 1,
+    "question": "Roles control which users can perform which actions on a change record. What are actions, which cannot be performed by anyone, even an administrator? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Update Change Type on an existing change record"
+      },
+      {
+        "letter": "B",
+        "text": "Delete a Change record"
+      },
+      {
+        "letter": "C",
+        "text": "Delete a Standard Change Template"
+      },
+      {
+        "letter": "D",
+        "text": "Delete CAB Definition"
+      }
+    ],
+    "correctAnswer": "AC",
+    "suggestedAnswer": "AC",
+    "explanation": ""
+  },
+  {
+    "id": 600125,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 125,
+    "topic": 1,
+    "question": "When is a change task for Post Implementation Review created for an unauthorized change?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "When the change request moves to Close"
+      },
+      {
+        "letter": "B",
+        "text": "When a change manager accepts the change"
+      },
+      {
+        "letter": "C",
+        "text": "When the change request moves to a state of Review"
+      },
+      {
+        "letter": "D",
+        "text": "When the change request moves to a state of Assess"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600126,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 126,
+    "topic": 1,
+    "question": "Problem management provides what benefits for Incident management? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Solutions implemented reduce future incidents"
+      },
+      {
+        "letter": "B",
+        "text": "Published workarounds help quickly resolve incidents"
+      },
+      {
+        "letter": "C",
+        "text": "Problem investigations automatically triggered for multiple user incidents"
+      },
+      {
+        "letter": "D",
+        "text": "Incident managers authorize problem investigations"
+      }
+    ],
+    "correctAnswer": "AB",
+    "suggestedAnswer": "AB",
+    "explanation": ""
+  },
+  {
+    "id": 600127,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 127,
+    "topic": 1,
+    "question": "A tester reports a bug, because they submitted a Known Error article from a Problem record, but it is not visible from the Known Error database. What could cause this?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The article is in draft state, but has not been published"
+      },
+      {
+        "letter": "B",
+        "text": "The Problem Management Best Practice - Madrid - Knowledge Integration plugin has not been activated"
+      },
+      {
+        "letter": "C",
+        "text": "The user criteria on the knowledge base is incorrect"
+      },
+      {
+        "letter": "D",
+        "text": "The tester is not impersonating an itil user"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600128,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 128,
+    "topic": 1,
+    "question": "Where can a change manager define the conditions that must be met before a change request can move from one state to another?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Model State Transition Conditions"
+      },
+      {
+        "letter": "B",
+        "text": "Dictionary Overrides"
+      },
+      {
+        "letter": "C",
+        "text": "State choices"
+      },
+      {
+        "letter": "D",
+        "text": "State conditions"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600129,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 129,
+    "topic": 1,
+    "question": "Where can a change manager define the interval frequency for unauthorized change detection?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The ci.change.unplanned business rule"
+      },
+      {
+        "letter": "B",
+        "text": "Event Processing Properties module"
+      },
+      {
+        "letter": "C",
+        "text": "Unauthorized Change Properties module"
+      },
+      {
+        "letter": "D",
+        "text": "Unauthorized change flow"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600130,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 130,
+    "topic": 1,
+    "question": "Prior to Quebec, when you click Change > Create New, which page is displayed?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Change Landing Page"
+      },
+      {
+        "letter": "B",
+        "text": "Change Form"
+      },
+      {
+        "letter": "C",
+        "text": "Change Catalog"
+      },
+      {
+        "letter": "D",
+        "text": "Change Wizard"
+      },
+      {
+        "letter": "E",
+        "text": "Change Interceptor"
+      }
+    ],
+    "correctAnswer": "E",
+    "suggestedAnswer": "E",
+    "explanation": ""
+  },
+  {
+    "id": 600131,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 131,
+    "topic": 1,
+    "question": "In the baseline implementation, what are key relationships between Change and Configuration Item (CI) records? (Choose three.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The CI Manager is part of the change approval workflow"
+      },
+      {
+        "letter": "B",
+        "text": "One Change can be submitted for multiple CIs"
+      },
+      {
+        "letter": "C",
+        "text": "Changes should reference at least one CI"
+      },
+      {
+        "letter": "D",
+        "text": "The CI Support Group is responsible for change implementations"
+      },
+      {
+        "letter": "E",
+        "text": "A CI can be affected by a change, even if it is not the CI being changed"
+      }
+    ],
+    "correctAnswer": "BCE",
+    "suggestedAnswer": "BCE",
+    "explanation": ""
+  },
+  {
+    "id": 600132,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 132,
+    "topic": 1,
+    "question": "In Change management, what allows customers to define condition based flows for a fit for purpose model?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "State Transition Models"
+      },
+      {
+        "letter": "B",
+        "text": "State Flows"
+      },
+      {
+        "letter": "C",
+        "text": "Workflows 2.0"
+      },
+      {
+        "letter": "D",
+        "text": "Conditional Change Models"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600133,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 133,
+    "topic": 1,
+    "question": "By default, a business rule, causes the Assignment group to be automatically set. How is the group identified?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Change group on CI record, or if empty, the Change group on the Service offering"
+      },
+      {
+        "letter": "B",
+        "text": "Support group on CI record, or the default assignment group for the user"
+      },
+      {
+        "letter": "C",
+        "text": "Support group on CI record, or if empty, the Support group on the Service"
+      },
+      {
+        "letter": "D",
+        "text": "Support group on CI record, or if empty, the Support group on the Service offering"
+      }
+    ],
+    "correctAnswer": "D",
+    "suggestedAnswer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 600134,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 134,
+    "topic": 1,
+    "question": "Your implementation has some legacy change types with workflows, and also some new change models. What option for Change Create New will support your scenario?\nA Change Landing Page",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Change Overview"
+      },
+      {
+        "letter": "B",
+        "text": "Change Interceptor"
+      },
+      {
+        "letter": "C",
+        "text": "Change Catalog"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600135,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 135,
+    "topic": 1,
+    "question": "Which Change request fields are used in conflict detection? (Choose three.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "CI Business criticality"
+      },
+      {
+        "letter": "B",
+        "text": "Planned end date"
+      },
+      {
+        "letter": "C",
+        "text": "Risk"
+      },
+      {
+        "letter": "D",
+        "text": "Planned start date"
+      },
+      {
+        "letter": "E",
+        "text": "Configuration item"
+      }
+    ],
+    "correctAnswer": "BDE",
+    "suggestedAnswer": "BDE",
+    "explanation": ""
+  },
+  {
+    "id": 600136,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 136,
+    "topic": 1,
+    "question": "What is an example of a Key Performance Indicator for Change management that is included with Performance Analytics, but not available in ServiceNow reporting? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "% Successful Changes"
+      },
+      {
+        "letter": "B",
+        "text": "Count of Completed Changes per Month, by Change Type"
+      },
+      {
+        "letter": "C",
+        "text": "% Unauthorized Changes"
+      },
+      {
+        "letter": "D",
+        "text": "Count of Completed Changes per Month, by Category"
+      }
+    ],
+    "correctAnswer": "AC",
+    "suggestedAnswer": "AC",
+    "explanation": ""
+  },
+  {
+    "id": 600137,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 137,
+    "topic": 1,
+    "question": "Your customer wants to add a notification to the Change - Emergency - Authorize Flow. What is the first thing you would do to meet this requirement?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Create a copy of the baseline Change - Emergency - Authorize Flow, and then edit the new copy"
+      },
+      {
+        "letter": "B",
+        "text": "Create a backup of the baseline Change - Emergency - Authorize Flow, and edit the baseline flow"
+      },
+      {
+        "letter": "C",
+        "text": "Deactivate the baseline Change - Emergency - Authorize Flow"
+      },
+      {
+        "letter": "D",
+        "text": "Unpublish the baseline Change - Emergency - Authorize Flow"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600138,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 138,
+    "topic": 1,
+    "question": "In Change Management, what does a Model State contain? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Model State transitions conditions"
+      },
+      {
+        "letter": "B",
+        "text": "Model State properties"
+      },
+      {
+        "letter": "C",
+        "text": "Model State transition policies"
+      },
+      {
+        "letter": "D",
+        "text": "Model State transitions"
+      }
+    ],
+    "correctAnswer": "AD",
+    "suggestedAnswer": "AD",
+    "explanation": ""
+  },
+  {
+    "id": 600139,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 139,
+    "topic": 1,
+    "question": "At which level can the type of knowledge feedback be enabled or disabled?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Knowledge base"
+      },
+      {
+        "letter": "B",
+        "text": "Knowledge article"
+      },
+      {
+        "letter": "C",
+        "text": "Knowledge category"
+      },
+      {
+        "letter": "D",
+        "text": "Knowledge article template"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600140,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 140,
+    "topic": 1,
+    "question": "A customer wants to add a new Catalog Item to the Service Catalog.\nWhat process would be used to ensure the new item is authorized?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Fulfillment Management"
+      },
+      {
+        "letter": "B",
+        "text": "Release Management"
+      },
+      {
+        "letter": "C",
+        "text": "Configuration Management"
+      },
+      {
+        "letter": "D",
+        "text": "Change Management"
+      },
+      {
+        "letter": "E",
+        "text": "Catalog Management"
+      }
+    ],
+    "correctAnswer": "D",
+    "suggestedAnswer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 600141,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 141,
+    "topic": 1,
+    "question": "Which of the following cannot be defined or set through a Catalog UI Policy?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Apply a requirement to all form views"
+      },
+      {
+        "letter": "B",
+        "text": "Setting a variable to mandatory"
+      },
+      {
+        "letter": "C",
+        "text": "Reverse UI Policy if conditions are false"
+      },
+      {
+        "letter": "D",
+        "text": "Setting a variable to read-only"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600142,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 142,
+    "topic": 1,
+    "question": "When configuring stages in Flow Designer, what are some of the options that can be done? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Stage labels and names can be changed"
+      },
+      {
+        "letter": "B",
+        "text": "States for the requested item records can be renamed"
+      },
+      {
+        "letter": "C",
+        "text": "Define a Service Level Agreement for a stage"
+      },
+      {
+        "letter": "D",
+        "text": "Estimated durations can be set"
+      }
+    ],
+    "correctAnswer": "AD",
+    "suggestedAnswer": "AD",
+    "explanation": ""
+  },
+  {
+    "id": 600143,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 143,
+    "topic": 1,
+    "question": "How are Service Catalogs and Catalog Items related? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "A catalog item can be associated with one or more service catalogs"
+      },
+      {
+        "letter": "B",
+        "text": "Access to catalog items is determined by the service catalog's assigned user criteria"
+      },
+      {
+        "letter": "C",
+        "text": "Service catalogs may contain multiple catalog items"
+      },
+      {
+        "letter": "D",
+        "text": "A catalog item can only be associated with one service catalog"
+      }
+    ],
+    "correctAnswer": "AC",
+    "suggestedAnswer": "AC",
+    "explanation": ""
+  },
+  {
+    "id": 600144,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 144,
+    "topic": 1,
+    "question": "Which role has the ability to modify the cart layout?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "itil"
+      },
+      {
+        "letter": "B",
+        "text": "itil_admin"
+      },
+      {
+        "letter": "C",
+        "text": "catalog_admin"
+      },
+      {
+        "letter": "D",
+        "text": "catalog_manager"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600145,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 145,
+    "topic": 1,
+    "question": "Which of the following elements are automatically included in the name of the update set for items published via Catalog Builder? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "catalog(s)"
+      },
+      {
+        "letter": "B",
+        "text": "item name"
+      },
+      {
+        "letter": "C",
+        "text": "variables"
+      },
+      {
+        "letter": "D",
+        "text": "item author"
+      },
+      {
+        "letter": "E",
+        "text": "timestamp"
+      }
+    ],
+    "correctAnswer": "BE",
+    "suggestedAnswer": "BE",
+    "explanation": ""
+  },
+  {
+    "id": 600146,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 146,
+    "topic": 1,
+    "question": "What are key relationships between Changes and Incidents? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Incidents autoclose upon closure of a related Change"
+      },
+      {
+        "letter": "B",
+        "text": "Incidents can be caused by a Change"
+      },
+      {
+        "letter": "C",
+        "text": "A Change can resolve Incidents"
+      },
+      {
+        "letter": "D",
+        "text": "Incident owners are part of the change approval workflow"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600147,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 147,
+    "topic": 1,
+    "question": "What are key relationships between Change and Problem records? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Changes which cause Incidents, should have an associated Problem"
+      },
+      {
+        "letter": "B",
+        "text": "A Problem can be solved by a Change"
+      },
+      {
+        "letter": "C",
+        "text": "A Change can cause a Problem"
+      },
+      {
+        "letter": "D",
+        "text": "A Problem must be associated with a Change, before it can be closed"
+      }
+    ],
+    "correctAnswer": "BC",
+    "suggestedAnswer": "BC",
+    "explanation": ""
+  },
+  {
+    "id": 600148,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 148,
+    "topic": 1,
+    "question": "You have just released a new Change Model to the testers. Testers report they can see the old change models, but cannot see the new change model on the change landing page.\nWhat could cause this?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Testers need itil role to see the change models"
+      },
+      {
+        "letter": "B",
+        "text": "New change model needs Active to be set to True"
+      },
+      {
+        "letter": "C",
+        "text": "New change models are only visible to Change Managers"
+      },
+      {
+        "letter": "D",
+        "text": "Workflow has not been published"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600149,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 149,
+    "topic": 1,
+    "question": "How are Features related to Products and Releases?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Emergency releases can include products and features"
+      },
+      {
+        "letter": "B",
+        "text": "Products have associated features, which are organized into releases"
+      },
+      {
+        "letter": "C",
+        "text": "Features are included in releases, not associated with products"
+      },
+      {
+        "letter": "D",
+        "text": "Products use features to define release types"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600150,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 150,
+    "topic": 1,
+    "question": "When a Service Desk again shares a \"How to\" item with a customer, what type of record is being shared?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Knowledge article"
+      },
+      {
+        "letter": "B",
+        "text": "Content object"
+      },
+      {
+        "letter": "C",
+        "text": "Information item"
+      },
+      {
+        "letter": "D",
+        "text": "How to document"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600151,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 151,
+    "topic": 1,
+    "question": "As of Quebec, Problem task records will move automatically from one state, to another state, provided the required fields are filled. What are those states?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Assess to Work in Progress"
+      },
+      {
+        "letter": "B",
+        "text": "On Hold to Work in Progress"
+      },
+      {
+        "letter": "C",
+        "text": "New to Assess"
+      },
+      {
+        "letter": "D",
+        "text": "Draft to Assess"
+      },
+      {
+        "letter": "E",
+        "text": "Work in Progress to Closed"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600152,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 152,
+    "topic": 1,
+    "question": "A new problem manager wants to know how to create reports for monitoring problem management activities. What do you recommend they do before creating new reports?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Submit a New Report Request via the service catalog"
+      },
+      {
+        "letter": "B",
+        "text": "Take the Performance Analytics fundamentals course"
+      },
+      {
+        "letter": "C",
+        "text": "Go to Reports > View/Run > All, then search for Problem reports"
+      },
+      {
+        "letter": "D",
+        "text": "Submit a request for the sn_report_creator role"
+      },
+      {
+        "letter": "E",
+        "text": "Turn on data collection jobs"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600153,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 153,
+    "topic": 1,
+    "question": "Your customer wants to know why users with the problem_coordinator role can Communicate workarounds, and fixes; but users with problem_task_analyst cannot. How do you explain this?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The technical resources working on the problem investigation are focused on the technical details, and may provide information that is not useful for the callers"
+      },
+      {
+        "letter": "B",
+        "text": "The problem coordinator is the only role with the ability to recall a message"
+      },
+      {
+        "letter": "C",
+        "text": "The problem coordinator is responsible for approving or rejecting the proposed message"
+      },
+      {
+        "letter": "D",
+        "text": "The message will be automatically displayed on the Portal"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600154,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 154,
+    "topic": 1,
+    "question": "Which incident management roles are activated by installing the ITSM Roles plugin (com.snc.itsm.roles)? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "sn_incident_read"
+      },
+      {
+        "letter": "B",
+        "text": "itsm_incident_read"
+      },
+      {
+        "letter": "C",
+        "text": "incident_manager"
+      },
+      {
+        "letter": "D",
+        "text": "sn_incident_write"
+      },
+      {
+        "letter": "E",
+        "text": "itsm_incident_write"
+      }
+    ],
+    "correctAnswer": "AD",
+    "suggestedAnswer": "AD",
+    "explanation": ""
+  },
+  {
+    "id": 600155,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 155,
+    "topic": 1,
+    "question": "A user wants to know what makes the Known Error knowledge base in ServiceNow different from all other knowledge bases. How should you respond?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The Known Error knowledge base documents problems that are under investigation, but not yet have a root cause"
+      },
+      {
+        "letter": "B",
+        "text": "Only users with sn_known_error_write can create Known Error articles"
+      },
+      {
+        "letter": "C",
+        "text": "Users with sn_problem_write can create known error articles, but not articles for other knowledge bases"
+      },
+      {
+        "letter": "D",
+        "text": "The Known Error knowledge articles use a template, which includes the Workaround and the Cause"
+      }
+    ],
+    "correctAnswer": "D",
+    "suggestedAnswer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 600156,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 156,
+    "topic": 1,
+    "question": "What are the different ways a user can locate items in a service catalog? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Use the search on catalog or portal"
+      },
+      {
+        "letter": "B",
+        "text": "Navigate through the categories"
+      },
+      {
+        "letter": "C",
+        "text": "Use the Top Request or Popular Items widget"
+      },
+      {
+        "letter": "D",
+        "text": "Use the application navigator"
+      }
+    ],
+    "correctAnswer": "AB",
+    "suggestedAnswer": "AB",
+    "explanation": ""
+  },
+  {
+    "id": 600157,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 157,
+    "topic": 1,
+    "question": "Your customer complains that when their users click on the Configuration Item magnifier from the Incident form, that they are overwhelmed by the volume of CIs to choose from. They want to exclude certain types of CIs from the CI lists on the Incident. Problem and Change forms. What do you recommend to your customer?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Add a Show field to the base cmdb table: Check the Show box on those CI records they want to display; make reference qualifier to display only the CIs with show=true"
+      },
+      {
+        "letter": "B",
+        "text": "Use the Principal CI class checkbox, to identify the CI classes that they want visible on the Incident, Problem, and Change forms"
+      },
+      {
+        "letter": "C",
+        "text": "Create an Access control to hide the unnecessary CIs from the itil users"
+      },
+      {
+        "letter": "D",
+        "text": "Make a show/hide UI action to show only the desired CIs to the itil users"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600158,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 158,
+    "topic": 1,
+    "question": "Incidents are stored in what table?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Incident [sn_task_incident]"
+      },
+      {
+        "letter": "B",
+        "text": "Incident [incident]"
+      },
+      {
+        "letter": "C",
+        "text": "Incident [task_incident]"
+      },
+      {
+        "letter": "D",
+        "text": "Incident [sn_incident]"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600159,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 159,
+    "topic": 1,
+    "question": "Incidents can be created and managed in the workspace, using UI layouts that are tailored to different personas, processes, and interfaces. Examples include:\n• Default\n• Major incidents\n• Self Service\n• Mobile\nWhat are these UI layouts called in the Now Platform?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Form Layouts"
+      },
+      {
+        "letter": "B",
+        "text": "Workspaces"
+      },
+      {
+        "letter": "C",
+        "text": "Forms"
+      },
+      {
+        "letter": "D",
+        "text": "Form Designs"
+      },
+      {
+        "letter": "E",
+        "text": "Views"
+      }
+    ],
+    "correctAnswer": "E",
+    "suggestedAnswer": "E",
+    "explanation": ""
+  },
+  {
+    "id": 600160,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 160,
+    "topic": 1,
+    "question": "The Major Incident Management (MIM) application is linked to the Incident management process, but the records have an additional set of States. What are these MI States?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Proposed, Accepted, Rejected, Cancelled"
+      },
+      {
+        "letter": "B",
+        "text": "Proposed, Accepted, Rejected, Reopened"
+      },
+      {
+        "letter": "C",
+        "text": "Proposed, Received, eCAB Convened, Closed"
+      },
+      {
+        "letter": "D",
+        "text": "New, Work in progress, Escalated, Communicated"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600161,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 161,
+    "topic": 1,
+    "question": "Your customer is a data center. They have a construction department that builds out spaces for new customers. The customer account representatives are responsible for initiating the construction requests. The guidelines are extensive for how to complete the construction request documentation.\nYour customer wants the catalog to contain two items:\n1. Construction request\n2. Getting Started with Construction Requests\nThe Getting Started Item should contain a link to a Knowledge Article.\nWhat type of item would you use to satisfy the requirement for the Getting Started Item?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Knowledge Item"
+      },
+      {
+        "letter": "B",
+        "text": "Record Producer"
+      },
+      {
+        "letter": "C",
+        "text": "Content Item"
+      },
+      {
+        "letter": "D",
+        "text": "Order Guide"
+      },
+      {
+        "letter": "E",
+        "text": "Catalog Item"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600162,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 162,
+    "topic": 1,
+    "question": "What is an example of a good use case for an Order Guide?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Order a set of Dishes"
+      },
+      {
+        "letter": "B",
+        "text": "Order a Custom Automobile"
+      },
+      {
+        "letter": "C",
+        "text": "Order a Technical Consultation"
+      },
+      {
+        "letter": "D",
+        "text": "Order a Couch"
+      },
+      {
+        "letter": "E",
+        "text": "Order a case of Laundry Soap"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600163,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 163,
+    "topic": 1,
+    "question": "Your customer has a catalog item for Request VPN. They would like to adjust the cart layout for only the VPN item, so the Quantity field is not displayed. How would you meet this requirement?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "On the Cart Layout, Columns tab, unselect Quantity column"
+      },
+      {
+        "letter": "B",
+        "text": "On the Catalog Item, Columns tab, unselect Quantity column"
+      },
+      {
+        "letter": "C",
+        "text": "On the Catalog Item, Advanced View, unselect Use cart layout, select No quantity"
+      },
+      {
+        "letter": "D",
+        "text": "On the Catalog, Advanced View, unselect Use cart layout, select No quantity"
+      },
+      {
+        "letter": "E",
+        "text": "On the Catalog Item, Cart Layout Related List, set the Quantity record to Inactive"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600164,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 164,
+    "topic": 1,
+    "question": "A manager wants to run a report on the Computer catalog items, to see how many requests are being made for the add on extra memory, as compared with those requiring only the base memory. How would you meet this requirement?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Build report on SC Task table, Group by Variables for Computer > Extra memory"
+      },
+      {
+        "letter": "B",
+        "text": "Build report on Requested Item table, Group by Variables for Computer > Extra memory"
+      },
+      {
+        "letter": "C",
+        "text": "Build report on Task table, Group by Variables for Computer > Extra memory"
+      },
+      {
+        "letter": "D",
+        "text": "Build report on Request table, Group by Variables for Computer > Extra memory"
+      },
+      {
+        "letter": "E",
+        "text": "Build report on Catalog Item table, Group by Variables for Computer > Extra memory"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600165,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 165,
+    "topic": 1,
+    "question": "Which record type would you use for an Ask a Question form that would generate an Incident?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Record Producer"
+      },
+      {
+        "letter": "B",
+        "text": "Order Guide"
+      },
+      {
+        "letter": "C",
+        "text": "Linked Item"
+      },
+      {
+        "letter": "D",
+        "text": "Catalog Item"
+      },
+      {
+        "letter": "E",
+        "text": "Content Item"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600166,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 166,
+    "topic": 1,
+    "question": "Which baseline Change Flow automatically generates a Change task, for Post Implementation Review?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Change - Emergency - Review"
+      },
+      {
+        "letter": "B",
+        "text": "Change - Emergency - Authorize"
+      },
+      {
+        "letter": "C",
+        "text": "Change - P1 - Review"
+      },
+      {
+        "letter": "D",
+        "text": "Change - Major Incident - Authorize"
+      },
+      {
+        "letter": "E",
+        "text": "Change - Emergency - PIR"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600167,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 167,
+    "topic": 1,
+    "question": "Your customer wants to use the Normal change model, but wants to add another level of approval for changes relating to the Service, SAP Enterprise Services.\nWhat should you do to satisfy this requirement?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Add a new Policy Input to the Normal Change Approval Policy"
+      },
+      {
+        "letter": "B",
+        "text": "Add a new Decision to the Normal Change Approval Policy"
+      },
+      {
+        "letter": "C",
+        "text": "Add a new Change Approval Policy"
+      },
+      {
+        "letter": "D",
+        "text": "Add a new Decision to the Normal Change Workflow"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600168,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 168,
+    "topic": 1,
+    "question": "What actions can a user with the itil_admin role take in support of Change Management? (Choose three.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Manage Risk Assessments"
+      },
+      {
+        "letter": "B",
+        "text": "Delete CAB Definition"
+      },
+      {
+        "letter": "C",
+        "text": "Manage Risk Conditions"
+      },
+      {
+        "letter": "D",
+        "text": "Delete Change"
+      },
+      {
+        "letter": "E",
+        "text": "Create and manage Approval Policies"
+      }
+    ],
+    "correctAnswer": "ACD",
+    "suggestedAnswer": "ACD",
+    "explanation": ""
+  },
+  {
+    "id": 600169,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 169,
+    "topic": 1,
+    "question": "You have just upgraded your instance and have not migrated to multimodal change.\nUsing the default settings, when you click on Change > Create new, what page displays?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Change Interceptor"
+      },
+      {
+        "letter": "B",
+        "text": "Change Form"
+      },
+      {
+        "letter": "C",
+        "text": "Change Landing Page"
+      },
+      {
+        "letter": "D",
+        "text": "Change Overview"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600170,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 170,
+    "topic": 1,
+    "question": "Which interface is designed for tier 1 IT agents who solve internal or external customer issues?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "ITSM Dashboard"
+      },
+      {
+        "letter": "B",
+        "text": "IT Service Management Workspace (Agent Workspace)"
+      },
+      {
+        "letter": "C",
+        "text": "ITIL Homepage"
+      },
+      {
+        "letter": "D",
+        "text": "Incident Overview"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600171,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 171,
+    "topic": 1,
+    "question": "Which should be used to explore the entire hierarchy and table definitions of the Configuration Management Database Classes?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Reports"
+      },
+      {
+        "letter": "B",
+        "text": "CI Class Manager"
+      },
+      {
+        "letter": "C",
+        "text": "Application Menus"
+      },
+      {
+        "letter": "D",
+        "text": "Dependency View"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600172,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 172,
+    "topic": 1,
+    "question": "Your customer needs different catalogs for:\nHuman Resources - employee facing - for submitting requests to HR\nCustomer - external customer facing - for ordering company products and services\nWhen these catalogs are created, in which table would the definition be stored?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Business Services Catalog [bs_catalog]"
+      },
+      {
+        "letter": "B",
+        "text": "Catalog [sc_catalog]"
+      },
+      {
+        "letter": "C",
+        "text": "Service Portfolio Catalog [sc_portfolio]"
+      },
+      {
+        "letter": "D",
+        "text": "Service Offering Catalog [sn_offering]"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600173,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 173,
+    "topic": 1,
+    "question": "When creating a catalog, which field specifies who can edit, update, and delete catalogs, categories, and catalog items?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Manager"
+      },
+      {
+        "letter": "B",
+        "text": "Contributors"
+      },
+      {
+        "letter": "C",
+        "text": "Owner"
+      },
+      {
+        "letter": "D",
+        "text": "Editors"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600174,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 174,
+    "topic": 1,
+    "question": "Which type of catalog item may be found in a Service Catalog?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Requested Items"
+      },
+      {
+        "letter": "B",
+        "text": "Record Producers"
+      },
+      {
+        "letter": "C",
+        "text": "Categories"
+      },
+      {
+        "letter": "D",
+        "text": "Execution Plans"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600175,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 175,
+    "topic": 1,
+    "question": "Which of the following are users able to do when configuring stages in Flow Designer? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Display the stages to the requester"
+      },
+      {
+        "letter": "B",
+        "text": "Create any number of stages"
+      },
+      {
+        "letter": "C",
+        "text": "Import a copy of a pre-defined stage set"
+      },
+      {
+        "letter": "D",
+        "text": "Define the stage set in a subflow"
+      }
+    ],
+    "correctAnswer": "BC",
+    "suggestedAnswer": "BC",
+    "explanation": ""
+  },
+  {
+    "id": 600176,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 176,
+    "topic": 1,
+    "question": "From which table, is the Incident table extended?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Task [task]"
+      },
+      {
+        "letter": "B",
+        "text": "Task [sn_task]"
+      },
+      {
+        "letter": "C",
+        "text": "Ticket [ticket]"
+      },
+      {
+        "letter": "D",
+        "text": "Work [sn_work]"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600177,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 177,
+    "topic": 1,
+    "question": "What optional Incident table is extended from the Task table?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Child Incident [incident_child]"
+      },
+      {
+        "letter": "B",
+        "text": "Major Incident [major_incident]"
+      },
+      {
+        "letter": "C",
+        "text": "Incident Task [incident task]"
+      },
+      {
+        "letter": "D",
+        "text": "Parent Incident [incident_parent]"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600178,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 178,
+    "topic": 1,
+    "question": "Which type of catalog item should be used to create an incident record from the portal?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Incident Template"
+      },
+      {
+        "letter": "B",
+        "text": "Request Item"
+      },
+      {
+        "letter": "C",
+        "text": "Order Guide"
+      },
+      {
+        "letter": "D",
+        "text": "Record Producer"
+      }
+    ],
+    "correctAnswer": "D",
+    "suggestedAnswer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 600179,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 179,
+    "topic": 1,
+    "question": "Category and Subcategory values can be set manually on the Incident form. What are disadvantages of this approach? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Too many options may confuse users and increase mis-categorization"
+      },
+      {
+        "letter": "B",
+        "text": "Choices have no additional metadata to drive process"
+      },
+      {
+        "letter": "C",
+        "text": "It is difficult to implement"
+      },
+      {
+        "letter": "D",
+        "text": "It is not part of the baseline instance"
+      }
+    ],
+    "correctAnswer": "AB",
+    "suggestedAnswer": "AB",
+    "explanation": ""
+  },
+  {
+    "id": 600180,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 180,
+    "topic": 1,
+    "question": "When using the baseline business rule, Populate Assignment Group based on CI/SO, what behavior would you expect on an Incident form? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "If selected CI does not have an Owner group, write the Support group from the Service Offering to the Assignment group field"
+      },
+      {
+        "letter": "B",
+        "text": "If selected CI has a Support group, write that group to the Assignment group field"
+      },
+      {
+        "letter": "C",
+        "text": "If selected CI has an Owner group, write that group to the Assignment group field"
+      },
+      {
+        "letter": "D",
+        "text": "If selected CI does not have a Support group, write the Support group from the Service Offering to the Assignment group field"
+      }
+    ],
+    "correctAnswer": "BD",
+    "suggestedAnswer": "BD",
+    "explanation": ""
+  },
+  {
+    "id": 600181,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 181,
+    "topic": 1,
+    "question": "When a user clicks on the Communicate workaround UI action on the Problem form, what happens?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Workaround is written to the Comments field on any open Incident associated with the problem"
+      },
+      {
+        "letter": "B",
+        "text": "Workaround is written to the Workaround field on any incident associated with the problem"
+      },
+      {
+        "letter": "C",
+        "text": "Workaround is written to a draft Knowledge article"
+      },
+      {
+        "letter": "D",
+        "text": "Workaround is written to the Work notes field on any open Incident associated with the problem"
+      }
+    ],
+    "correctAnswer": "D",
+    "suggestedAnswer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 600182,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 182,
+    "topic": 1,
+    "question": "A tester wants to submit a bug report, because they are not able to see the Communicate Fix link under the Related Links on the Problem form.\nWhat do you recommend that they confirm, before submitting the bug report? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Tester is impersonating a user with communications.manager role"
+      },
+      {
+        "letter": "B",
+        "text": "Tester is impersonating the assignee, which has the problem_coordinator role"
+      },
+      {
+        "letter": "C",
+        "text": "Tester is impersonating a user with problem_coordinator role"
+      },
+      {
+        "letter": "D",
+        "text": "The Fix notes field is filled in and saved"
+      }
+    ],
+    "correctAnswer": "CD",
+    "suggestedAnswer": "CD",
+    "explanation": ""
+  },
+  {
+    "id": 600183,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 183,
+    "topic": 1,
+    "question": "Problem and Problem Task records, move automatically from New to Assess states, when which fields are filled? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Short Descriptor"
+      },
+      {
+        "letter": "B",
+        "text": "State"
+      },
+      {
+        "letter": "C",
+        "text": "Assigned to"
+      },
+      {
+        "letter": "D",
+        "text": "Configuration Item"
+      }
+    ],
+    "correctAnswer": "BC",
+    "suggestedAnswer": "BC",
+    "explanation": ""
+  },
+  {
+    "id": 600184,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 184,
+    "topic": 1,
+    "question": "Which of the following are defined for a given change model? (Choose three.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Phase transitions"
+      },
+      {
+        "letter": "B",
+        "text": "State model"
+      },
+      {
+        "letter": "C",
+        "text": "State transition conditions"
+      },
+      {
+        "letter": "D",
+        "text": "Phase model"
+      },
+      {
+        "letter": "E",
+        "text": "State transitions"
+      }
+    ],
+    "correctAnswer": "BCE",
+    "suggestedAnswer": "BCE",
+    "explanation": ""
+  },
+  {
+    "id": 600185,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 185,
+    "topic": 1,
+    "question": "On a Change Approval Definition record, what does the ‘wait for’ condition define?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Whether the change approval is sent to an individual user or a group"
+      },
+      {
+        "letter": "B",
+        "text": "The state the change must be in before the approval notifications can be sent"
+      },
+      {
+        "letter": "C",
+        "text": "The number or percentage of users from the approval group that must approve the change"
+      },
+      {
+        "letter": "D",
+        "text": "The fields that must be populated before the approval can be requested"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600186,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 186,
+    "topic": 1,
+    "question": "Your customer has an external system, which is used to perform changes. Your customer wants to capture these changes in your instance for reporting and CMDB maintenance purposes.\nWhat baseline Change Model supports this scenario?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Cloud Infrastructure"
+      },
+      {
+        "letter": "B",
+        "text": "Automated Changes"
+      },
+      {
+        "letter": "C",
+        "text": "Retroactive Changes"
+      },
+      {
+        "letter": "D",
+        "text": "Change Registration"
+      },
+      {
+        "letter": "E",
+        "text": "Unauthorized Changes"
+      }
+    ],
+    "correctAnswer": "D",
+    "suggestedAnswer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 600187,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 187,
+    "topic": 1,
+    "question": "Where are the technical approvals defined, that are executed in the Change - Normal - Assess flow?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Change Approval Policy"
+      },
+      {
+        "letter": "B",
+        "text": "Change Assess Approval Subflow"
+      },
+      {
+        "letter": "C",
+        "text": "Change Approval Matrix"
+      },
+      {
+        "letter": "D",
+        "text": "Change Approval Subflow"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600188,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 188,
+    "topic": 1,
+    "question": "What is the trigger for the Change - Normal - Assess Flow?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "A Change request using the Normal Change model is moved to the Assess state"
+      },
+      {
+        "letter": "B",
+        "text": "A Change request using the Normal Change model is created"
+      },
+      {
+        "letter": "C",
+        "text": "A Change request using the Normal Change model is Low Risk, and is moved to the Assess state"
+      },
+      {
+        "letter": "D",
+        "text": "A Change request using the Normal Change model is Assigned to a group"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600189,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 189,
+    "topic": 1,
+    "question": "A CAB manager is looking for a way to make their CAB meetings more organized and efficient. They want to be able to:\n• Define CAB meeting agendas\n• View change calendars\n• Review, Approve or Reject changes directly from the change application\nWhat feature would you recommend?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Change CAB Dashboard"
+      },
+      {
+        "letter": "B",
+        "text": "CMDB Health Dashboard"
+      },
+      {
+        "letter": "C",
+        "text": "CAB Taskboard"
+      },
+      {
+        "letter": "D",
+        "text": "Change Overview"
+      },
+      {
+        "letter": "E",
+        "text": "CAB Workbench"
+      }
+    ],
+    "correctAnswer": "E",
+    "suggestedAnswer": "E",
+    "explanation": ""
+  },
+  {
+    "id": 600190,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 190,
+    "topic": 1,
+    "question": "What are the Release types available on the baseline release record?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Standard, Normal, Prototype, Patch"
+      },
+      {
+        "letter": "B",
+        "text": "Major, Minor, Upgrade, Emergency, Maintenance, Patch"
+      },
+      {
+        "letter": "C",
+        "text": "Standard, Normal, Emergency"
+      },
+      {
+        "letter": "D",
+        "text": "Alpha, Beta, Snapshot, Nightly, Milestone, Release Candidate"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600191,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 191,
+    "topic": 1,
+    "question": "A new problem manager wants a high level view of the activities in problem management.\nWhat module do you recommend?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Problem > Homepage"
+      },
+      {
+        "letter": "B",
+        "text": "Problem > Overview"
+      },
+      {
+        "letter": "C",
+        "text": "ITIL Manager > Homepage"
+      },
+      {
+        "letter": "D",
+        "text": "Problem > Process Health Dashboard"
+      },
+      {
+        "letter": "E",
+        "text": "Problem > Dashboard"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600192,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 192,
+    "topic": 1,
+    "question": "Why don't Problem records automatically move from Resolved to Closed after the fix is implemented?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "It is designed to follow the ITIL4 standard"
+      },
+      {
+        "letter": "B",
+        "text": "There is a scheduled job that automatically moves Resolved problems to Closed after 7 days"
+      },
+      {
+        "letter": "C",
+        "text": "There is no Closed state. Problem records are moved to Completed"
+      },
+      {
+        "letter": "D",
+        "text": "It is good practice to monitor fixes implemented, to ensure the underlying issues are resolved, before closing a problem record"
+      }
+    ],
+    "correctAnswer": "D",
+    "suggestedAnswer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 600193,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 193,
+    "topic": 1,
+    "question": "In the life of a Problem record, there are opportunities to click the Re-Analyze button and move backwards in the lifecycle.\nWhen you click the Re-Analyze button, what state is set on the problem record?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Assess"
+      },
+      {
+        "letter": "B",
+        "text": "Draft"
+      },
+      {
+        "letter": "C",
+        "text": "Root Cause Analysis"
+      },
+      {
+        "letter": "D",
+        "text": "Fix in Progress"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600194,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 194,
+    "topic": 1,
+    "question": "The key stakeholder for your ITSM implementation wants to have SLAs on every Task record.\nWhat advice do you give regarding SLAs on Problem records?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "SLAs are essential to problem management, as support specialists need to quickly identify root causes"
+      },
+      {
+        "letter": "B",
+        "text": "SLAs may be counterproductive to problem management, as the key objective is to permanently fix an error no matter how long that may take"
+      },
+      {
+        "letter": "C",
+        "text": "SLAs are available for problem management, but require custom code"
+      },
+      {
+        "letter": "D",
+        "text": "SLAs are recommended in the ITIL framework for problem management"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600195,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 195,
+    "topic": 1,
+    "question": "What are two effective measures of performance for the Problem Management process? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Problems older than 30 days by Priority and State"
+      },
+      {
+        "letter": "B",
+        "text": "Number of Problem that have Breached SLAs"
+      },
+      {
+        "letter": "C",
+        "text": "Percentage of Problem Resolution within SLA by Category"
+      },
+      {
+        "letter": "D",
+        "text": "Average Problem Resolution Time"
+      }
+    ],
+    "correctAnswer": "AD",
+    "suggestedAnswer": "AD",
+    "explanation": ""
+  },
+  {
+    "id": 600196,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 196,
+    "topic": 1,
+    "question": "When defining SLAs for the service catalog, at what level is the SLA typically defined?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Requested Item"
+      },
+      {
+        "letter": "B",
+        "text": "Request"
+      },
+      {
+        "letter": "C",
+        "text": "Service Catalog"
+      },
+      {
+        "letter": "D",
+        "text": "Catalog Task"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600197,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 197,
+    "topic": 1,
+    "question": "What functionality can be used to define the sequence of activities that should be taken to complete catalog items? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Activity May"
+      },
+      {
+        "letter": "B",
+        "text": "Workflow"
+      },
+      {
+        "letter": "C",
+        "text": "State Transitions"
+      },
+      {
+        "letter": "D",
+        "text": "Flow"
+      }
+    ],
+    "correctAnswer": "BD",
+    "suggestedAnswer": "BD",
+    "explanation": ""
+  },
+  {
+    "id": 600198,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 198,
+    "topic": 1,
+    "question": "Your customer wants to limit the users who are able to see internal Network requests, to members of the Network department.\nWhich roles would enable you to make these required changes? (Choose two.)",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "catalog_editor"
+      },
+      {
+        "letter": "B",
+        "text": "user_criteria_admin"
+      },
+      {
+        "letter": "C",
+        "text": "catalog_admin"
+      },
+      {
+        "letter": "D",
+        "text": "catalog_manager"
+      }
+    ],
+    "correctAnswer": "BC",
+    "suggestedAnswer": "BC",
+    "explanation": ""
+  },
+  {
+    "id": 600199,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 199,
+    "topic": 1,
+    "question": "What should you use to capture data in a grid layout on a catalog item?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Multi-row variable set"
+      },
+      {
+        "letter": "B",
+        "text": "Variable set"
+      },
+      {
+        "letter": "C",
+        "text": "Cascade variable"
+      },
+      {
+        "letter": "D",
+        "text": "Grid variable"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "explanation": ""
+  },
+  {
+    "id": 600200,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 200,
+    "topic": 1,
+    "question": "From a data model perspective, which table is the base class for the configuration management database?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Configuration Item [cmdb_ci]"
+      },
+      {
+        "letter": "B",
+        "text": "Asset [asset]"
+      },
+      {
+        "letter": "C",
+        "text": "Base Item [cmdb_base_item]"
+      },
+      {
+        "letter": "D",
+        "text": "Base Configuration Item [cmdb]"
+      }
+    ],
+    "correctAnswer": "D",
+    "suggestedAnswer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 600201,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 201,
+    "topic": 1,
+    "question": "On an incident record, where are the fields that appear on the caller lookup select box defined?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The Caller lookup field on the [user] table"
+      },
+      {
+        "letter": "B",
+        "text": "The ref_ac_column attribute from the dictionary entry"
+      },
+      {
+        "letter": "C",
+        "text": "The ref_contributions attribute on the caller lookup form"
+      },
+      {
+        "letter": "D",
+        "text": "The form design of the caller lookup form"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600202,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 202,
+    "topic": 1,
+    "question": "Where do you enable the Search as feature for an incident?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "incident.deflection system property"
+      },
+      {
+        "letter": "B",
+        "text": "Incident Properties application"
+      },
+      {
+        "letter": "C",
+        "text": "Related Search Results table configuration"
+      },
+      {
+        "letter": "D",
+        "text": "Incident form design"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "explanation": ""
+  },
+  {
+    "id": 600203,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 203,
+    "topic": 1,
+    "question": "If the Assignment group is empty on an incident record, what happens when an agent that is a member of a single user groups clicks the Assign to me UI action?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The agent is prompted to select the Assignment group"
+      },
+      {
+        "letter": "B",
+        "text": "The Assignment group field is populated with agent’s user group"
+      },
+      {
+        "letter": "C",
+        "text": "An error is displayed indicating the Assignment group field must be populated before executing the Assign to me UI action"
+      },
+      {
+        "letter": "D",
+        "text": "The Assignment group field remains empty"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  },
+  {
+    "id": 600204,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 204,
+    "topic": 1,
+    "question": "A problem record is the Parent to what record?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Known Error"
+      },
+      {
+        "letter": "B",
+        "text": "Workaround"
+      },
+      {
+        "letter": "C",
+        "text": "Major Incident"
+      },
+      {
+        "letter": "D",
+        "text": "Problem Task"
+      },
+      {
+        "letter": "E",
+        "text": "Related Incidents"
+      }
+    ],
+    "correctAnswer": "D",
+    "suggestedAnswer": "D",
+    "explanation": ""
+  },
+  {
+    "id": 600205,
+    "exam": "cis-itsm",
+    "questionType": "mcq",
+    "questionNumber": 205,
+    "topic": 1,
+    "question": "When you create a problem from an incident, impact, urgency and priority are automatically populated, from the incident record. Your problem management process owner wants the problem manager to be responsible for assessing the impact and urgency on the problem, so they don't want the values from incident to be copied over.\nWhat module would you use to make this adjustment?",
+    "imageUrl": "",
+    "imageAlt": "",
+    "options": [
+      {
+        "letter": "A",
+        "text": "System Policy > Rules > Priority Lookup Rules"
+      },
+      {
+        "letter": "B",
+        "text": "Problem > Administration > Problem Properties"
+      },
+      {
+        "letter": "C",
+        "text": "ITSM > Administration > Properties"
+      },
+      {
+        "letter": "D",
+        "text": "Incident > Administration > Incident Properties"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "explanation": ""
+  }
+]

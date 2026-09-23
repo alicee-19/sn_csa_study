@@ -33,7 +33,7 @@ export interface StudyProgress {
 
 export type StudyMode = "flashcard" | "quiz" | "exam";
 export type QuestionFilter = "all" | "failed" | "random" | "information";
-export type ExamTrack = "cis-df" | "cad";
+export type ExamTrack = "cis-df" | "cis-itsm" | "cis-hr" | "cad";
 export type QuestionType = "mcq" | "drag_drop" | "information";
 export type QuestionDataSource = "examtopics" | "local";
 export type QuestionSource = QuestionDataSource | "all";

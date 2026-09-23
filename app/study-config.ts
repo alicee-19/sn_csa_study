@@ -42,4 +42,24 @@ export const STUDY_CONFIG: Record<ExamTrack, StudyExamConfig> = {
       },
     ],
   },
+  "cis-itsm": {
+    label: "CIS - ITSM",
+    sources: [
+      {
+        id: "examtopics",
+        label: "ExamTopics",
+        modes: ["flashcard", "quiz", "exam"],
+      },
+    ],
+  },
+  "cis-hr": {
+    label: "CIS - HR",
+    sources: [
+      {
+        id: "examtopics",
+        label: "ExamTopics",
+        modes: ["flashcard", "quiz", "exam"],
+      },
+    ],
+  },
 };

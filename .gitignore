@@ -50,3 +50,9 @@ DEPLOYMENT.md
 parseQuestions.js
 QUICKSTART.md
 
+# Data source files and conversion tooling
+app/data/*.md
+app/data/*.txt
+scripts/*.py
+*.ipynb
+
